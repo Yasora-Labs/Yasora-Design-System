@@ -1,7 +1,7 @@
 # YasCareer — Yasora Jasmine Glass v0.2.0 Integration Handoff
 
 - **Package**: `@yasora/design-system` `v0.2.0` (private repo: `Yasora-Labs/Yasora-Design-System`)
-- **Commit**: `2b32180`
+- **Commit**: `7ef7879`
 - **Tag**: `v0.2.0`
 - **Look**: Optical Glass (obsidian + lavender, 44% glass, 28px blur, aurora, 18-32px radii) with per-product accent via `data-product` (`src/css/products.css`)
 - **Playground QA URL**: `http://127.0.0.1:8790/`
@@ -32,7 +32,7 @@ node "${YDS_DIR:-.}/scripts/lint-overrides.mjs" <path/to/yasora.overrides.css>
 
 ## Verification checklist
 
-- [ ] Pinned to `@yasora/design-system` v0.2.0 (`2b32180`)
+- [ ] Pinned to `@yasora/design-system` v0.2.0 (`7ef7879`)
 - [ ] Dark and light themes verified; contrast >= WCAG AA
 - [ ] LTR and RTL layouts verified (logical CSS properties; directional icons use `data-mirror="rtl"`)
 - [ ] Reduced motion and solid glass fallback verified

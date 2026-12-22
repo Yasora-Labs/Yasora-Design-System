@@ -1,22 +1,22 @@
 # YasNava — Yasora Jasmine Glass v0.2.0 Integration Handoff
 
 - **Package**: `@yasora/design-system` `v0.2.0` (private repo: `Yasora-Labs/Yasora-Design-System`)
-- **Commit**: `2b32180`
+- **Commit**: `7ef7879`
 - **Tag**: `v0.2.0`
 - **Look**: Optical Glass (obsidian + lavender, 44% glass, 28px blur, aurora, 18-32px radii) with per-product accent via `data-product` (`src/css/products.css`)
 - **Playground QA URL**: `http://127.0.0.1:8790/`
 
 ## What to replace
 
-Map generic surfaces, typography, glass levels, chips, cards, popovers, buttons, forms, dialogs, and tabs to `@yasora/design-system` tokens (`dist/css/tokens.css`, `src/fonts/fonts.css`, `src/css/base.css`, `src/css/components.css`, `dist/icons/sprite.svg`). The base look is Optical Glass (obsidian `#1b1a27`, lavender `#b69aff` / `#7353be`), so YasNava needs no accent override: set `data-product="yasnava"` (or omit it). Opt into the aurora backdrop with class `yas-aurora` on the app shell.
+NOTHING. YasNava UI is frozen by owner decision: make no visual or CSS change in the YasNava repositories. Jasmine Glass v0.2.0 is derived from the existing YasNava Optical Glass look and is the reference the other products follow.
 
 ## What to preserve
 
-Preserve ALL existing TV D-pad navigation, spatial focus order, media player transport/HUD controls, subtitle/audio controls, multilingual font routing, click-only single-open card popover semantics, and backend behaviour.
+Preserve the entire existing YasNava UI as-is, including TV D-pad navigation, media player HUD, multilingual font routing and the click-only card popover.
 
 ## Platform notes
 
-For Android/TV native modules, consume `dist/android/values/yasora_tokens.xml`, `dist/android/values-night/yasora_tokens.xml`, and `dist/android/YasoraTokens.kt`. Use `data-profile="tv"` on web TV shells so glass automatically falls back to solid and targets scale to 56px.
+No adoption is requested. If YasNava ever opts in, that needs a separate owner decision; `data-product="yasnava"` in `src/css/products.css` already matches its current lavender accent.
 
 ## Controlled overrides
 
@@ -32,7 +32,7 @@ node "${YDS_DIR:-.}/scripts/lint-overrides.mjs" <path/to/yasora.overrides.css>
 
 ## Verification checklist
 
-- [ ] Pinned to `@yasora/design-system` v0.2.0 (`2b32180`)
+- [ ] Pinned to `@yasora/design-system` v0.2.0 (`7ef7879`)
 - [ ] Dark and light themes verified; contrast >= WCAG AA
 - [ ] LTR and RTL layouts verified (logical CSS properties; directional icons use `data-mirror="rtl"`)
 - [ ] Reduced motion and solid glass fallback verified
