@@ -1,5 +1,5 @@
 // Yasora Jasmine Glass behaviours as light-DOM custom elements (styled by components.css). Framework-agnostic, no dependencies.
-// Public API v0.3: <yas-popover> <yas-tabs> <yas-menu> <yas-dialog> <yas-tooltip> + yasToast() + yasSpatialNav().
+// Public API v0.4: <yas-popover> <yas-tabs> <yas-menu> <yas-dialog> <yas-tooltip> + yasToast() + yasSpatialNav().
 const define = (name, cls) => { if (!customElements.get(name)) customElements.define(name, cls); };
 let uid = 0;
 const id = (p) => `${p}-${++uid}`;

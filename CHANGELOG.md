@@ -2,6 +2,14 @@
 
 All notable changes to `@yasora/design-system` follow Semantic Versioning.
 
+## v0.4.0 (2026-12-22)
+
+- **App look, not website look.** v0.3 used the YasMemora website teal-slate surfaces; v0.4 uses the real app default (Midnight and Snow themes in `src/core/themes.ts` and `web/src/index.css`, read only), with oklch neutrals converted to hex.
+- Dark: bg `#070707` (oklch 0.13), card `#0f0f0f`, raised `#1d1d1d`, text `#f5f5f5`, muted `#989898`, border white 9%, accent `#7db0b3`, accent ink `#1b1b1a`, glass 76% card, app 4-layer hairline shadows. Light (Snow): bg `#ffffff`, surface `#f6f6f5`, text `#1b1b1a`, muted `#6b6b68`, border `#e9e9e6`, glass 82%.
+- Deviations for AA, documented in the token descriptions: light accent `#0f7a70` (the app Teal preset `#13897f` darkened to 4.5:1 with white; the app paints a custom hex unchanged in both schemes) and light focus `#6b6b68` (the app ring `#b4b4b0` is under 3:1). Dark text-secondary `#c7c7c7` is derived between the app foreground and muted text.
+- Palette keys: `sand-*`, `canvas`, `mineral-300|500` removed; `ink-*` are now neutral, `snow-*`, `mist-50`, `charcoal`, `mineral-400|700` added.
+- Per-product accents (YasCareer, YasGuard, YasForma) kept with contrast tests; accent ink on dark is `#1b1b1a`. YasNava and YasMemora are untouched.
+
 ## v0.3.0 (2026-12-22)
 
 - **Look now matches YasMemora**, replacing v0.2 Optical Glass (YasNava-based). Values come from the YasMemora app and site CSS (read only): dark bg `#101314` / card `#191d1f` / raised `#282f31`, light bg `#faf9f5` / card `#fffefa`, text `#f5f5ef` / `#151b1b`, accent `#7db0b3` (dark) / `#286d68` (light), focus `#a8dcd7` / `#286d68`.
