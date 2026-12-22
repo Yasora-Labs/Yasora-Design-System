@@ -1,12 +1,14 @@
-# YasNava — Yasora Jasmine Glass v0.1.0 Integration Handoff
+# YasNava — Yasora Jasmine Glass v0.2.0 Integration Handoff
 
-- **Package**: `@yasora/design-system` `v0.1.0` (private repo: `Yasora-Labs/Yasora-Design-System`)
-- **Commit**: `cbc7aea`
+- **Package**: `@yasora/design-system` `v0.2.0` (private repo: `Yasora-Labs/Yasora-Design-System`)
+- **Commit**: `2b32180`
+- **Tag**: `v0.2.0`
+- **Look**: Optical Glass (obsidian + lavender, 44% glass, 28px blur, aurora, 18-32px radii) with per-product accent via `data-product` (`src/css/products.css`)
 - **Playground QA URL**: `http://127.0.0.1:8790/`
 
 ## What to replace
 
-Map generic surfaces, typography, glass levels, chips, cards, popovers, buttons, forms, dialogs, and tabs to `@yasora/design-system` tokens (`dist/css/tokens.css`, `src/fonts/fonts.css`, `src/css/base.css`, `src/css/components.css`, `dist/icons/sprite.svg`). Move product violet accent into a theme-scoped `yasora.overrides.css`.
+Map generic surfaces, typography, glass levels, chips, cards, popovers, buttons, forms, dialogs, and tabs to `@yasora/design-system` tokens (`dist/css/tokens.css`, `src/fonts/fonts.css`, `src/css/base.css`, `src/css/components.css`, `dist/icons/sprite.svg`). The base look is Optical Glass (obsidian `#1b1a27`, lavender `#b69aff` / `#7353be`), so YasNava needs no accent override: set `data-product="yasnava"` (or omit it). Opt into the aurora backdrop with class `yas-aurora` on the app shell.
 
 ## What to preserve
 
@@ -30,7 +32,7 @@ node "${YDS_DIR:-.}/scripts/lint-overrides.mjs" <path/to/yasora.overrides.css>
 
 ## Verification checklist
 
-- [ ] Pinned to `@yasora/design-system` v0.1.0 (`cbc7aea`)
+- [ ] Pinned to `@yasora/design-system` v0.2.0 (`2b32180`)
 - [ ] Dark and light themes verified; contrast >= WCAG AA
 - [ ] LTR and RTL layouts verified (logical CSS properties; directional icons use `data-mirror="rtl"`)
 - [ ] Reduced motion and solid glass fallback verified

@@ -1,12 +1,14 @@
-# YasCareer — Yasora Jasmine Glass v0.1.0 Integration Handoff
+# YasCareer — Yasora Jasmine Glass v0.2.0 Integration Handoff
 
-- **Package**: `@yasora/design-system` `v0.1.0` (private repo: `Yasora-Labs/Yasora-Design-System`)
-- **Commit**: `cbc7aea`
+- **Package**: `@yasora/design-system` `v0.2.0` (private repo: `Yasora-Labs/Yasora-Design-System`)
+- **Commit**: `2b32180`
+- **Tag**: `v0.2.0`
+- **Look**: Optical Glass (obsidian + lavender, 44% glass, 28px blur, aurora, 18-32px radii) with per-product accent via `data-product` (`src/css/products.css`)
 - **Playground QA URL**: `http://127.0.0.1:8790/`
 
 ## What to replace
 
-Replace ad-hoc `:root` / `[data-theme="light"]` color, radius, border, glass, button, card, table, and badge CSS rules with `@yasora/design-system` v0.1.0 (`tokens.css`, `fonts.css`, `base.css`, `components.css`) and reuse the canonical 5-petal `jasmine-mark.svg` from `dist/icons/`.
+Replace ad-hoc `:root` / `[data-theme="light"]` color, radius, border, glass, button, card, table, and badge CSS rules with `@yasora/design-system` v0.2.0 (`tokens.css`, `fonts.css`, `base.css`, `components.css`) and reuse the canonical 5-petal `jasmine-mark.svg` from `dist/icons/`.
 
 ## What to preserve
 
@@ -14,7 +16,7 @@ Preserve ALL job-discovery workflows, local privacy boundaries, keyboard shortcu
 
 ## Platform notes
 
-YasCareer already aligns with the canonical ink + ivory + jasmine-gold accent, so no accent override is required unless a theme-scoped adjustment checked by `lint-overrides.mjs` is needed.
+Optical Glass replaces the v0.1 ink + ivory look. Keep the jasmine-gold identity as a product accent: set `data-product="yascareer"` and load `src/css/products.css` (gold `#e0b95e` dark, `#8a640f` light). Remove local `:root` gold/ivory constants.
 
 ## Controlled overrides
 
@@ -30,7 +32,7 @@ node "${YDS_DIR:-.}/scripts/lint-overrides.mjs" <path/to/yasora.overrides.css>
 
 ## Verification checklist
 
-- [ ] Pinned to `@yasora/design-system` v0.1.0 (`cbc7aea`)
+- [ ] Pinned to `@yasora/design-system` v0.2.0 (`2b32180`)
 - [ ] Dark and light themes verified; contrast >= WCAG AA
 - [ ] LTR and RTL layouts verified (logical CSS properties; directional icons use `data-mirror="rtl"`)
 - [ ] Reduced motion and solid glass fallback verified

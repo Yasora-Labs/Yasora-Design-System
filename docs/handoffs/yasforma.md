@@ -1,12 +1,14 @@
-# YasForma — Yasora Jasmine Glass v0.1.0 Integration Handoff
+# YasForma — Yasora Jasmine Glass v0.2.0 Integration Handoff
 
-- **Package**: `@yasora/design-system` `v0.1.0` (private repo: `Yasora-Labs/Yasora-Design-System`)
-- **Commit**: `cbc7aea`
+- **Package**: `@yasora/design-system` `v0.2.0` (private repo: `Yasora-Labs/Yasora-Design-System`)
+- **Commit**: `2b32180`
+- **Tag**: `v0.2.0`
+- **Look**: Optical Glass (obsidian + lavender, 44% glass, 28px blur, aurora, 18-32px radii) with per-product accent via `data-product` (`src/css/products.css`)
 - **Playground QA URL**: `http://127.0.0.1:8790/`
 
 ## What to replace
 
-Align native desktop palette constants with `dist/js/tokens.json` (canonical Jasmine Glass dark/light ink ramp + ivory/gold semantic colors) and align Android resources with `dist/android/values*/yasora_tokens.xml` and `dist/android/YasoraTokens.kt`. Use `dist/icons/jasmine-mark.svg` as the canonical mark.
+Align native desktop palette constants with `dist/js/tokens.json` (Optical Glass dark/light obsidian and lilac ramps plus semantic colors; accent blue `#7db4ee` dark, `#1f5fa8` light) and align Android resources with `dist/android/values*/yasora_tokens.xml` and `dist/android/YasoraTokens.kt`. Use `dist/icons/jasmine-mark.svg` as the canonical mark.
 
 ## What to preserve
 
@@ -30,7 +32,7 @@ node "${YDS_DIR:-.}/scripts/lint-overrides.mjs" <path/to/yasora.overrides.css>
 
 ## Verification checklist
 
-- [ ] Pinned to `@yasora/design-system` v0.1.0 (`cbc7aea`)
+- [ ] Pinned to `@yasora/design-system` v0.2.0 (`2b32180`)
 - [ ] Dark and light themes verified; contrast >= WCAG AA
 - [ ] LTR and RTL layouts verified (logical CSS properties; directional icons use `data-mirror="rtl"`)
 - [ ] Reduced motion and solid glass fallback verified

@@ -1,12 +1,14 @@
-# YasGuard — Yasora Jasmine Glass v0.1.0 Integration Handoff
+# YasGuard — Yasora Jasmine Glass v0.2.0 Integration Handoff
 
-- **Package**: `@yasora/design-system` `v0.1.0` (private repo: `Yasora-Labs/Yasora-Design-System`)
-- **Commit**: `cbc7aea`
+- **Package**: `@yasora/design-system` `v0.2.0` (private repo: `Yasora-Labs/Yasora-Design-System`)
+- **Commit**: `2b32180`
+- **Tag**: `v0.2.0`
+- **Look**: Optical Glass (obsidian + lavender, 44% glass, 28px blur, aurora, 18-32px radii) with per-product accent via `data-product` (`src/css/products.css`)
 - **Playground QA URL**: `http://127.0.0.1:8790/`
 
 ## What to replace
 
-For any web status/dashboard UI or future visual view, consume `@yasora/design-system` v0.1.0 tokens and `.yas-table`, `.yas-badge--ok|--warn|--err|--info`, `.yas-card`, `.yas-nav`, and `.yas-state` classes. Do not add a duplicate local token sheet or custom icon set.
+For any web status/dashboard UI or future visual view, consume `@yasora/design-system` v0.2.0 tokens and `.yas-table`, `.yas-badge--ok|--warn|--err|--info`, `.yas-card`, `.yas-nav`, and `.yas-state` classes. Do not add a duplicate local token sheet or custom icon set. Set `data-product="yasguard"` and load `src/css/products.css` for the green accent.
 
 ## What to preserve
 
@@ -14,7 +16,7 @@ Preserve ALL CLI commands, local-first storage, exit codes, and security invaria
 
 ## Platform notes
 
-If no web UI exists in the current branch, record the pinned version (`0.1.0`, ref `cbc7aea`) for the dashboard milestone and run `lint-overrides.mjs` when CSS is introduced.
+If no web UI exists in the current branch, record the pinned version (`0.2.0`, ref `2b32180`) for the dashboard milestone and run `lint-overrides.mjs` when CSS is introduced.
 
 ## Controlled overrides
 
@@ -30,7 +32,7 @@ node "${YDS_DIR:-.}/scripts/lint-overrides.mjs" <path/to/yasora.overrides.css>
 
 ## Verification checklist
 
-- [ ] Pinned to `@yasora/design-system` v0.1.0 (`cbc7aea`)
+- [ ] Pinned to `@yasora/design-system` v0.2.0 (`2b32180`)
 - [ ] Dark and light themes verified; contrast >= WCAG AA
 - [ ] LTR and RTL layouts verified (logical CSS properties; directional icons use `data-mirror="rtl"`)
 - [ ] Reduced motion and solid glass fallback verified
