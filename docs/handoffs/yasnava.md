@@ -1,7 +1,7 @@
 # YasNava — Yasora Jasmine Glass v0.3.0 Integration Handoff
 
 - **Package**: `@yasora/design-system` `v0.3.0` (private repo: `Yasora-Labs/Yasora-Design-System`)
-- **Commit**: `120553b`
+- **Commit**: `b42dab3`
 - **Tag**: `v0.3.0`
 - **Look**: YasMemora glass (teal-mineral slate, 82% glass, 18px blur, hairline shadows, 8-16px radii, default accent `#7db0b3` dark / `#286d68` light) with per-product accent via `data-product` (`src/css/products.css`)
 - **Playground QA URL**: `http://127.0.0.1:8790/`
@@ -32,7 +32,7 @@ node "${YDS_DIR:-.}/scripts/lint-overrides.mjs" <path/to/yasora.overrides.css>
 
 ## Verification checklist
 
-- [ ] Pinned to `@yasora/design-system` v0.3.0 (`120553b`)
+- [ ] Pinned to `@yasora/design-system` v0.3.0 (`b42dab3`)
 - [ ] Dark and light themes verified; contrast >= WCAG AA
 - [ ] LTR and RTL layouts verified (logical CSS properties; directional icons use `data-mirror="rtl"`)
 - [ ] Reduced motion and solid glass fallback verified
