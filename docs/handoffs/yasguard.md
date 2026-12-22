@@ -1,8 +1,7 @@
 # YasGuard — Yasora Jasmine Glass v0.1.0 Integration Handoff
 
 - **Package**: `@yasora/design-system` `v0.1.0` (private repo: `Yasora-Labs/Yasora-Design-System`)
-- **Commit**: `349505c`
-- **Target worker dispatch**: `ctx_f745debaa617`
+- **Commit**: `cbc7aea`
 - **Playground QA URL**: `http://127.0.0.1:8790/`
 
 ## What to replace
@@ -11,11 +10,11 @@ For any web status/dashboard UI or future visual view, consume `@yasora/design-s
 
 ## What to preserve
 
-Preserve ALL YasGuard MIT-licensed CLI commands, lock/coordination protocol, local-first storage, exit codes, and security invariants. CLI-only output stays deterministic plain text/JSON.
+Preserve ALL CLI commands, local-first storage, exit codes, and security invariants. CLI output stays deterministic plain text/JSON.
 
 ## Platform notes
 
-If YasGuard currently has no web UI in your active branch, record the pinned version (`0.1.0`, ref `349505c`) in docs for the dashboard milestone and run `lint-overrides.mjs` when CSS is introduced.
+If no web UI exists in the current branch, record the pinned version (`0.1.0`, ref `cbc7aea`) for the dashboard milestone and run `lint-overrides.mjs` when CSS is introduced.
 
 ## Controlled overrides
 
@@ -23,18 +22,18 @@ Only override these five variables in a dedicated `yasora.overrides.css`:
 `--yas-color-accent`, `--yas-color-accent-ink`, `--yas-font-stack`, `--yas-radius-md`, `--yas-glass-bg`.
 Theme-scope accent overrides with `[data-theme="dark"]` / `[data-theme="light"]`.
 
-Verify before committing:
+Verify before committing (from the design-system repo root, or set `YDS_DIR`):
 
 ```sh
-node /Users/USER/Developer/YasoraLabs-Public/Yasora-Design-System/scripts/lint-overrides.mjs <path/to/yasora.overrides.css>
+node "${YDS_DIR:-.}/scripts/lint-overrides.mjs" <path/to/yasora.overrides.css>
 ```
 
 ## Verification checklist
 
-- [ ] Pinned to `@yasora/design-system` v0.1.0 (`349505c`)
+- [ ] Pinned to `@yasora/design-system` v0.1.0 (`cbc7aea`)
 - [ ] Dark and light themes verified; contrast >= WCAG AA
 - [ ] LTR and RTL layouts verified (logical CSS properties; directional icons use `data-mirror="rtl"`)
 - [ ] Reduced motion and solid glass fallback verified
 - [ ] `lint-overrides.mjs` reports clean (if using overrides)
 - [ ] Existing functional, keyboard/D-pad, and product regression tests still pass
-- [ ] Integrate after your current task step and report status + commit SHA
+- [ ] Integrate after the current task step and report status + commit SHA

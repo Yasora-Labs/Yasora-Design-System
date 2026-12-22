@@ -7,7 +7,7 @@
 .pv-swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: var(--yas-space-3); }
 .pv-sw { display: grid; gap: var(--yas-space-1); font-size: var(--yas-font-size-xs); }
 .pv-sw i { block-size: 48px; border-radius: var(--yas-radius-sm); border: 1px solid var(--yas-color-border); }
-.pv-sw code { color: var(--yas-color-text-muted); font-variant-numeric: tabular-nums; }
+.pv-sw code { color: var(--yas-color-text-muted); font-variant-numeric: tabular-nums; direction: ltr; unicode-bidi: isolate; text-align: match-parent; }
 .pv-row { display: flex; flex-wrap: wrap; gap: var(--yas-space-3); align-items: center; margin-block-end: var(--yas-space-3); }
 .pv-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--yas-space-4); align-items: start; }
 /* Studio backdrop with architectural bands to verify glass refraction honestly without decorative blobs. */

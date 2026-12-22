@@ -36,9 +36,9 @@ const RTL = new Set(['fa', 'ar', 'he']);
 
 const sections = {
   colors() {
-    const group = (title, prefix) => `<h3>${title}</h3><div class="pv-swatches">${Object.entries(tokens.core).filter(([k]) => k.startsWith(prefix)).map(([k, v]) => `<div class="pv-sw"><i style="background:${v}"></i><b>${k.split('.').pop()}</b><code>${v}</code></div>`).join('')}</div>`;
+    const group = (title, prefix) => `<h3>${title}</h3><div class="pv-swatches">${Object.entries(tokens.core).filter(([k]) => k.startsWith(prefix)).map(([k, v]) => `<div class="pv-sw"><i style="background:${v}"></i><b>${k.split('.').pop()}</b><code dir="ltr">${v}</code></div>`).join('')}</div>`;
     const activeTheme = de.dataset.theme === 'light' ? 'light' : 'dark';
-    const sem = Object.keys(tokens.dark).filter((k) => k.startsWith('color.')).map((k) => `<div class="pv-sw"><i style="background:var(--yas-${k.replace(/\./g, '-')})"></i><b>${k.slice(6)}</b><code>${tokens[activeTheme][k]}</code></div>`).join('');
+    const sem = Object.keys(tokens.dark).filter((k) => k.startsWith('color.')).map((k) => `<div class="pv-sw"><i style="background:var(--yas-${k.replace(/\./g, '-')})"></i><b>${k.slice(6)}</b><code dir="ltr">${tokens[activeTheme][k]}</code></div>`).join('');
     return wrap(
       head('Colors', 'One ink neutral ramp, three text roles, and jasmine gold as the quiet accent across light and dark themes')
       + sec('Semantic colors (current theme)', `<div class="pv-swatches">${sem}</div>`, 'Components consume semantic tokens only; product overrides are checked by lint-overrides.mjs.')
