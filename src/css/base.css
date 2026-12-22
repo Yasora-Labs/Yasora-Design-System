@@ -42,17 +42,6 @@ a { color: var(--yas-color-accent); }
 }
 @media (forced-colors: active) { :focus-visible { outline-color: Highlight; } .yas-btn, .yas-card { border: 1px solid CanvasText; } }
 
-/* Aurora: the Optical Glass backdrop. Two soft washes on the obsidian bg, brand-level (not product-overridable). Opt in with class="yas-aurora" on body or a shell. */
-.yas-aurora {
-  background:
-    radial-gradient(60% 50% at 12% 0%, var(--yas-color-aurora-a), transparent 70%),
-    radial-gradient(50% 45% at 92% 6%, var(--yas-color-aurora-b), transparent 70%),
-    var(--yas-color-bg);
-  background-repeat: no-repeat;
-}
-body.yas-aurora { min-block-size: 100dvh; }
-[data-profile="tv"] .yas-aurora, [data-glass="solid"] .yas-aurora { background: var(--yas-color-bg); }
-
 /* Glass surface */
 .yas-glass, .yas-card--glass {
   background: var(--yas-glass-bg); color: var(--yas-color-text); border: 1px solid var(--yas-color-glass-edge); border-radius: var(--yas-radius-lg);

@@ -1,14 +1,14 @@
-# YasNava — Yasora Jasmine Glass v0.2.0 Integration Handoff
+# YasNava — Yasora Jasmine Glass v0.3.0 Integration Handoff
 
-- **Package**: `@yasora/design-system` `v0.2.0` (private repo: `Yasora-Labs/Yasora-Design-System`)
-- **Commit**: `7ef7879`
-- **Tag**: `v0.2.0`
-- **Look**: Optical Glass (obsidian + lavender, 44% glass, 28px blur, aurora, 18-32px radii) with per-product accent via `data-product` (`src/css/products.css`)
+- **Package**: `@yasora/design-system` `v0.3.0` (private repo: `Yasora-Labs/Yasora-Design-System`)
+- **Commit**: `120553b`
+- **Tag**: `v0.3.0`
+- **Look**: YasMemora glass (teal-mineral slate, 82% glass, 18px blur, hairline shadows, 8-16px radii, default accent `#7db0b3` dark / `#286d68` light) with per-product accent via `data-product` (`src/css/products.css`)
 - **Playground QA URL**: `http://127.0.0.1:8790/`
 
 ## What to replace
 
-NOTHING. YasNava UI is frozen by owner decision: make no visual or CSS change in the YasNava repositories. Jasmine Glass v0.2.0 is derived from the existing YasNava Optical Glass look and is the reference the other products follow.
+NOTHING. YasNava UI is frozen by owner decision: make no visual or CSS change in the YasNava repositories. Jasmine Glass v0.3.0 is based on the YasMemora glass UI, not on YasNava, so there is nothing for YasNava to adopt.
 
 ## What to preserve
 
@@ -16,7 +16,7 @@ Preserve the entire existing YasNava UI as-is, including TV D-pad navigation, me
 
 ## Platform notes
 
-No adoption is requested. If YasNava ever opts in, that needs a separate owner decision; `data-product="yasnava"` in `src/css/products.css` already matches its current lavender accent.
+No adoption is requested. If YasNava ever opts in, that needs a separate owner decision; there is deliberately no YasNava preset in `src/css/products.css`.
 
 ## Controlled overrides
 
@@ -32,7 +32,7 @@ node "${YDS_DIR:-.}/scripts/lint-overrides.mjs" <path/to/yasora.overrides.css>
 
 ## Verification checklist
 
-- [ ] Pinned to `@yasora/design-system` v0.2.0 (`7ef7879`)
+- [ ] Pinned to `@yasora/design-system` v0.3.0 (`120553b`)
 - [ ] Dark and light themes verified; contrast >= WCAG AA
 - [ ] LTR and RTL layouts verified (logical CSS properties; directional icons use `data-mirror="rtl"`)
 - [ ] Reduced motion and solid glass fallback verified

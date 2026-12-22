@@ -9,7 +9,7 @@ de.dataset.theme = q.get('theme') ?? 'dark';
 de.dir = q.get('dir') ?? 'ltr';
 de.lang = q.get('lang') ?? 'en';
 de.dataset.glass = q.get('glass') ?? 'balanced';
-const PRODUCTS = ['yasnava', 'yascareer', 'yasguard', 'yasforma'];
+const PRODUCTS = ['yascareer', 'yasguard', 'yasforma'];
 const product = q.get('product') || PRODUCTS.find((p) => s.startsWith(p));
 if (product) de.dataset.product = product;
 if (q.get('profile') === 'tv') de.dataset.profile = 'tv';

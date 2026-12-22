@@ -1,25 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Generated. Do not edit. -->
 <resources>
-  <color name="yas_color_bg">#1b1a27</color>
-  <color name="yas_color_surface">#222132</color>
-  <color name="yas_color_surface_raised">#2b2a3e</color>
-  <color name="yas_color_text">#f4f1fb</color>
-  <color name="yas_color_text_secondary">#bdb8d2</color>
-  <color name="yas_color_text_muted">#9d98b4</color>
-  <color name="yas_color_border">#1affffff</color>
-  <color name="yas_color_accent">#b69aff</color>
-  <color name="yas_color_accent_ink">#1b1a27</color>
+  <color name="yas_color_bg">#101314</color>
+  <color name="yas_color_surface">#191d1f</color>
+  <color name="yas_color_surface_raised">#282f31</color>
+  <color name="yas_color_text">#f5f5ef</color>
+  <color name="yas_color_text_secondary">#d6dbd9</color>
+  <color name="yas_color_text_muted">#a5aeac</color>
+  <color name="yas_color_border">#24ffffff</color>
+  <color name="yas_color_accent">#7db0b3</color>
+  <color name="yas_color_accent_ink">#0b1112</color>
   <color name="yas_color_ok">#6fd0a0</color>
   <color name="yas_color_warn">#e8b05a</color>
   <color name="yas_color_err">#f08a93</color>
   <color name="yas_color_info">#7db4ee</color>
-  <color name="yas_color_focus">#cdb8ff</color>
-  <color name="yas_color_aurora_a">#597353be</color>
-  <color name="yas_color_aurora_b">#334a5bd4</color>
-  <color name="yas_color_glass_subtle">#521b1a27</color>
-  <color name="yas_color_glass_balanced">#701b1a27</color>
-  <color name="yas_color_glass_strong">#b81b1a27</color>
-  <color name="yas_color_glass_solid">#222132</color>
-  <color name="yas_color_glass_edge">#24ffffff</color>
+  <color name="yas_color_focus">#a8dcd7</color>
+  <color name="yas_color_glass_subtle">#a8191d1f</color>
+  <color name="yas_color_glass_balanced">#d1191d1f</color>
+  <color name="yas_color_glass_strong">#f0191d1f</color>
+  <color name="yas_color_glass_solid">#191d1f</color>
+  <color name="yas_color_glass_edge">#1cffffff</color>
 </resources>

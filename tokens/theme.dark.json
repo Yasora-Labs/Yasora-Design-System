@@ -1,27 +1,28 @@
 {
   "color": {
     "$type": "color",
-    "bg": { "$value": "#1b1a27" },
-    "surface": { "$value": "#222132" },
-    "surface-raised": { "$value": "#2b2a3e" },
-    "text": { "$value": "#f4f1fb" },
-    "text-secondary": { "$value": "#bdb8d2" },
-    "text-muted": { "$value": "#9d98b4" },
-    "border": { "$value": "#ffffff1a" },
-    "accent": { "$value": "#b69aff" },
-    "accent-ink": { "$value": "#1b1a27" },
+    "bg": { "$value": "#101314" },
+    "surface": { "$value": "#191d1f" },
+    "surface-raised": { "$value": "#282f31" },
+    "text": { "$value": "#f5f5ef" },
+    "text-secondary": { "$value": "#d6dbd9" },
+    "text-muted": { "$value": "#a5aeac" },
+    "border": { "$value": "#ffffff24" },
+    "accent": { "$value": "#7db0b3" },
+    "accent-ink": { "$value": "#0b1112" },
     "ok": { "$value": "#6fd0a0" },
     "warn": { "$value": "#e8b05a" },
     "err": { "$value": "#f08a93" },
     "info": { "$value": "#7db4ee" },
-    "focus": { "$value": "#cdb8ff" },
-    "aurora-a": { "$value": "#7353be59", "$description": "Aurora wash, top start. Brand-level: not overridable per product." },
-    "aurora-b": { "$value": "#4a5bd433", "$description": "Aurora wash, top end." },
-    "glass-subtle": { "$value": "#1b1a2752" },
-    "glass-balanced": { "$value": "#1b1a2770", "$description": "44% obsidian: the Optical Glass default." },
-    "glass-strong": { "$value": "#1b1a27b8" },
-    "glass-solid": { "$value": "#222132", "$description": "Opaque fallback used when backdrop-filter is unsupported, disabled or too costly (TV)." },
-    "glass-edge": { "$value": "#ffffff24" }
+    "focus": { "$value": "#a8dcd7" },
+    "glass-subtle": { "$value": "#191d1fa8" },
+    "glass-balanced": { "$value": "#191d1fd1", "$description": "82% card colour: the YasMemora glass default." },
+    "glass-strong": { "$value": "#191d1ff0" },
+    "glass-solid": { "$value": "#191d1f", "$description": "Opaque fallback used when backdrop-filter is unsupported, disabled or too costly (TV)." },
+    "glass-edge": { "$value": "#ffffff1c" }
   },
-  "shadow": { "card": { "$value": "0 8px 24px #00000047" }, "popover": { "$value": "0 16px 48px #0000008c" } }
+  "shadow": {
+    "card": { "$value": "0 0 0 0.5px #0000000f, 0 1px 2px #0000000f, 0 4px 10px -2px #00000012, inset 0 0.5px 0 #f5f5ef1f", "$description": "Hairline: 0.5px ring, tight drop, top shine (YasMemora glass shadow)." },
+    "popover": { "$value": "0 0 0 0.5px #00000014, 0 2px 5px #00000014, 0 10px 22px -6px #00000024, inset 0 0.5px 0 #f5f5ef21" }
+  }
 }

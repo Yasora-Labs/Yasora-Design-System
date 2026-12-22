@@ -1,14 +1,14 @@
-# YasForma — Yasora Jasmine Glass v0.2.0 Integration Handoff
+# YasForma — Yasora Jasmine Glass v0.3.0 Integration Handoff
 
-- **Package**: `@yasora/design-system` `v0.2.0` (private repo: `Yasora-Labs/Yasora-Design-System`)
-- **Commit**: `7ef7879`
-- **Tag**: `v0.2.0`
-- **Look**: Optical Glass (obsidian + lavender, 44% glass, 28px blur, aurora, 18-32px radii) with per-product accent via `data-product` (`src/css/products.css`)
+- **Package**: `@yasora/design-system` `v0.3.0` (private repo: `Yasora-Labs/Yasora-Design-System`)
+- **Commit**: `120553b`
+- **Tag**: `v0.3.0`
+- **Look**: YasMemora glass (teal-mineral slate, 82% glass, 18px blur, hairline shadows, 8-16px radii, default accent `#7db0b3` dark / `#286d68` light) with per-product accent via `data-product` (`src/css/products.css`)
 - **Playground QA URL**: `http://127.0.0.1:8790/`
 
 ## What to replace
 
-Align native desktop palette constants with `dist/js/tokens.json` (Optical Glass dark/light obsidian and lilac ramps plus semantic colors; accent blue `#7db4ee` dark, `#1f5fa8` light) and align Android resources with `dist/android/values*/yasora_tokens.xml` and `dist/android/YasoraTokens.kt`. Use `dist/icons/jasmine-mark.svg` as the canonical mark.
+Align native desktop palette constants with `dist/js/tokens.json` (YasMemora glass dark/light slate and sand ramps plus semantic colors; accent blue `#7db4ee` dark, `#1f5fa8` light) and align Android resources with `dist/android/values*/yasora_tokens.xml` and `dist/android/YasoraTokens.kt`. Use `dist/icons/jasmine-mark.svg` as the canonical mark.
 
 ## What to preserve
 
@@ -32,7 +32,7 @@ node "${YDS_DIR:-.}/scripts/lint-overrides.mjs" <path/to/yasora.overrides.css>
 
 ## Verification checklist
 
-- [ ] Pinned to `@yasora/design-system` v0.2.0 (`7ef7879`)
+- [ ] Pinned to `@yasora/design-system` v0.3.0 (`120553b`)
 - [ ] Dark and light themes verified; contrast >= WCAG AA
 - [ ] LTR and RTL layouts verified (logical CSS properties; directional icons use `data-mirror="rtl"`)
 - [ ] Reduced motion and solid glass fallback verified

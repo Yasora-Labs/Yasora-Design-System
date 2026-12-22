@@ -2,6 +2,14 @@
 
 All notable changes to `@yasora/design-system` follow Semantic Versioning.
 
+## v0.3.0 (2026-12-22)
+
+- **Look now matches YasMemora**, replacing v0.2 Optical Glass (YasNava-based). Values come from the YasMemora app and site CSS (read only): dark bg `#101314` / card `#191d1f` / raised `#282f31`, light bg `#faf9f5` / card `#fffefa`, text `#f5f5ef` / `#151b1b`, accent `#7db0b3` (dark) / `#286d68` (light), focus `#a8dcd7` / `#286d68`.
+- Glass: 82% card colour, blur 8/18/20px, saturate 1.1/1.45/1.5, hairline shadows (0.5px ring, tight drop, top shine). Radii 8/10/12/16px. Aurora removed (YasMemora is matte).
+- Palette keys: `lilac-*` to `sand-*`, `lavender-*` to `mineral-*`, new `canvas`.
+- `products.css` keeps per-product accents for YasCareer (gold), YasGuard (green) and YasForma (blue); the YasNava preset is removed because YasNava is unchanged.
+- Baselines and evidence regenerated. Breaking for consumers: re-pin to `v0.3.0`.
+
 ## v0.2.0 (2026-12-22)
 
 - **Optical Glass look** replaces the v0.1 ink/ivory/gold palette: obsidian `#1b1a27`, lavender `#b69aff` (dark) / `#7353be` (light), 44% glass (`glass-balanced`), 28px blur, aurora backdrop (`.yas-aurora`, tokens `color.aurora-a|b`), radii 12/18/24/32 (`radius.sm|md|lg|xl`). Heading weight is now 600.

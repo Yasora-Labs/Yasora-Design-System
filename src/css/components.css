@@ -1,4 +1,4 @@
-/* Yasora Jasmine Glass components v0.2 (Optical Glass). Logical properties only (RTL-safe). Each state is styled: hover, focus-visible, active, disabled, loading, error. */
+/* Yasora Jasmine Glass components v0.3 (YasMemora glass). Logical properties only (RTL-safe). Each state is styled: hover, focus-visible, active, disabled, loading, error. */
 .yas-btn {
   display: inline-flex; align-items: center; justify-content: center; gap: var(--yas-space-2); min-block-size: var(--yas-target); padding-inline: var(--yas-space-4);
   border: 1px solid var(--yas-color-border); border-radius: var(--yas-radius-pill); background: transparent; color: var(--yas-color-text);

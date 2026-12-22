@@ -1,6 +1,6 @@
 {
   "name": "@yasora/design-system",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Yasora Jasmine Glass: the official Yasora Labs design system",
   "scripts": {
     "build": "node scripts/build-tokens.mjs && node scripts/build-icons.mjs",

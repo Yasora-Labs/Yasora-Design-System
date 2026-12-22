@@ -51,8 +51,8 @@ test('every token appears in CSS, Kotlin and Swift outputs', () => {
 });
 
 test('android XML: ARGB order and night theme', () => {
-  assert.match(read('dist/android/values-night/yasora_tokens.xml'), /<color name="yas_color_glass_balanced">#701b1a27<\/color>/);
-  assert.match(read('dist/android/values/yasora_tokens.xml'), /<color name="yas_color_bg">#f3f0fa<\/color>/);
+  assert.match(read('dist/android/values-night/yasora_tokens.xml'), /<color name="yas_color_glass_balanced">#d1191d1f<\/color>/);
+  assert.match(read('dist/android/values/yasora_tokens.xml'), /<color name="yas_color_bg">#faf9f5<\/color>/);
   assert.match(read('dist/android/values/yasora_tokens.xml'), /<dimen name="yas_size_target_min">44dp<\/dimen>/);
 });
 
@@ -75,7 +75,7 @@ for (const theme of ['dark', 'light']) {
 }
 
 test('override lint: allows product accent, rejects forbidden overrides', () => {
-  assert.deepEqual(lintCss(`[data-theme="dark"]{--yas-color-accent:#e0b95e;--yas-color-accent-ink:#1b1a27}`), []);
+  assert.deepEqual(lintCss(`[data-theme="dark"]{--yas-color-accent:#e0b95e;--yas-color-accent-ink:#0b1112}`), []);
   assert.deepEqual(lintCss('[data-theme="dark"]{--yas-color-accent:#c5b2f2;--yas-color-accent-ink:#101116}[data-theme="light"]{--yas-color-accent:#5b4bc4;--yas-color-accent-ink:#fff}'), [], 'theme-scoped violet accent');
   assert.ok(lintCss(':root{--yas-color-accent:#c5b2f2}').some((e) => /light bg/.test(e)), 'unscoped lavender fails on light');
   assert.ok(lintCss(':root{--yas-color-err:#f00}').some((e) => /cannot be overridden/.test(e)));
@@ -100,6 +100,6 @@ test('products.css: every product accent passes contrast in its theme', () => {
     assert.ok(contrast(ink, accent) >= 4.5, `${prod} ${theme} ink on accent`);
     (seen[prod] ??= new Set()).add(theme);
   }
-  assert.deepEqual(Object.keys(seen).sort(), ['yascareer', 'yasforma', 'yasguard', 'yasnava']);
+  assert.deepEqual(Object.keys(seen).sort(), ['yascareer', 'yasforma', 'yasguard']);
   for (const s of Object.values(seen)) assert.equal(s.size, 2, 'dark and light both defined');
 });

@@ -13,16 +13,16 @@ const PRODUCTS = [
   {
     id: 'yasnava',
     name: 'YasNava',
-    replace: 'NOTHING. YasNava UI is frozen by owner decision: make no visual or CSS change in the YasNava repositories. Jasmine Glass v' + pkg.version + ' is derived from the existing YasNava Optical Glass look and is the reference the other products follow.',
+    replace: 'NOTHING. YasNava UI is frozen by owner decision: make no visual or CSS change in the YasNava repositories. Jasmine Glass v' + pkg.version + ' is based on the YasMemora glass UI, not on YasNava, so there is nothing for YasNava to adopt.',
     preserve: 'Preserve the entire existing YasNava UI as-is, including TV D-pad navigation, media player HUD, multilingual font routing and the click-only card popover.',
-    notes: 'No adoption is requested. If YasNava ever opts in, that needs a separate owner decision; `data-product="yasnava"` in `src/css/products.css` already matches its current lavender accent.',
+    notes: 'No adoption is requested. If YasNava ever opts in, that needs a separate owner decision; there is deliberately no YasNava preset in `src/css/products.css`.',
   },
   {
     id: 'yascareer',
     name: 'YasCareer',
     replace: 'Replace ad-hoc `:root` / `[data-theme="light"]` color, radius, border, glass, button, card, table, and badge CSS rules with `@yasora/design-system` v' + pkg.version + ' (`tokens.css`, `fonts.css`, `base.css`, `components.css`) and reuse the canonical 5-petal `jasmine-mark.svg` from `dist/icons/`.',
     preserve: 'Preserve ALL job-discovery workflows, local privacy boundaries, keyboard shortcuts, form validation, filters, saved-role state, and existing test assertions. Never weaken tests or remove focus rings.',
-    notes: 'Optical Glass replaces the v0.1 ink + ivory look. Keep the jasmine-gold identity as a product accent: set `data-product="yascareer"` and load `src/css/products.css` (gold `#e0b95e` dark, `#8a640f` light). Remove local `:root` gold/ivory constants.',
+    notes: 'The YasMemora glass look replaces the v0.1 ink + ivory look. Keep the jasmine-gold identity as a product accent: set `data-product="yascareer"` and load `src/css/products.css` (gold `#e0b95e` dark, `#8a640f` light). Remove local `:root` gold/ivory constants.',
   },
   {
     id: 'yasguard',
@@ -34,7 +34,7 @@ const PRODUCTS = [
   {
     id: 'yasforma',
     name: 'YasForma',
-    replace: 'Align native desktop palette constants with `dist/js/tokens.json` (Optical Glass dark/light obsidian and lilac ramps plus semantic colors; accent blue `#7db4ee` dark, `#1f5fa8` light) and align Android resources with `dist/android/values*/yasora_tokens.xml` and `dist/android/YasoraTokens.kt`. Use `dist/icons/jasmine-mark.svg` as the canonical mark.',
+    replace: 'Align native desktop palette constants with `dist/js/tokens.json` (YasMemora glass dark/light slate and sand ramps plus semantic colors; accent blue `#7db4ee` dark, `#1f5fa8` light) and align Android resources with `dist/android/values*/yasora_tokens.xml` and `dist/android/YasoraTokens.kt`. Use `dist/icons/jasmine-mark.svg` as the canonical mark.',
     preserve: 'Preserve ALL document conversion workflows, desktop packaging, file dialogs, progress reporting, and error recovery.',
     notes: 'Native desktop and Android implementations should follow the same visual language via native token mapping (see `docs/PLATFORM_ADAPTERS.md`), not by wrapping a WebView.',
   },
@@ -49,7 +49,7 @@ for (const p of PRODUCTS) {
 - **Package**: \`@yasora/design-system\` \`v${pkg.version}\` (private repo: \`Yasora-Labs/Yasora-Design-System\`)
 - **Commit**: \`${sha}\`
 - **Tag**: \`v${pkg.version}\`
-- **Look**: Optical Glass (obsidian + lavender, 44% glass, 28px blur, aurora, 18-32px radii) with per-product accent via \`data-product\` (\`src/css/products.css\`)
+- **Look**: YasMemora glass (teal-mineral slate, 82% glass, 18px blur, hairline shadows, 8-16px radii, default accent \`#7db0b3\` dark / \`#286d68\` light) with per-product accent via \`data-product\` (\`src/css/products.css\`)
 - **Playground QA URL**: \`http://127.0.0.1:8790/\`
 
 ## What to replace
