@@ -1,4 +1,4 @@
-// CI test tooling only (owner-approved narrow exception to "no Playwright for QA"); manual review happens in the Orca browser.
+// CI test tooling only; manual review happens in a regular browser.
 import { defineConfig } from '@playwright/test';
 export default defineConfig({
   testDir: 'tests/e2e', timeout: 30000, fullyParallel: true, reporter: [['list']],

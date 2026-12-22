@@ -8,22 +8,22 @@ extension Color {
 }
 
 public enum YasoraCore {
-    public static let colorPaletteInk950 = Color(argb: 0xFF0C0D10)
-    public static let colorPaletteInk900 = Color(argb: 0xFF101116)
-    public static let colorPaletteInk850 = Color(argb: 0xFF15171C)
-    public static let colorPaletteInk800 = Color(argb: 0xFF1B1E25)
-    public static let colorPaletteInk700 = Color(argb: 0xFF272B35)
-    public static let colorPaletteInk500 = Color(argb: 0xFF6F7685)
-    public static let colorPaletteInk300 = Color(argb: 0xFFA9AFBD)
-    public static let colorPaletteIvory50 = Color(argb: 0xFFF5F2EB)
-    public static let colorPaletteIvory100 = Color(argb: 0xFFECE8DE)
-    public static let colorPaletteIvory200 = Color(argb: 0xFFDCD6C8)
-    public static let colorPalettePaper = Color(argb: 0xFFFBFAF6)
+    public static let colorPaletteInk950 = Color(argb: 0xFF14131E)
+    public static let colorPaletteInk900 = Color(argb: 0xFF1B1A27)
+    public static let colorPaletteInk850 = Color(argb: 0xFF222132)
+    public static let colorPaletteInk800 = Color(argb: 0xFF2B2A3E)
+    public static let colorPaletteInk700 = Color(argb: 0xFF3A3852)
+    public static let colorPaletteInk500 = Color(argb: 0xFF7A7694)
+    public static let colorPaletteInk300 = Color(argb: 0xFFB3AEC8)
+    public static let colorPaletteLilac50 = Color(argb: 0xFFF4F1FB)
+    public static let colorPaletteLilac100 = Color(argb: 0xFFE8E3F5)
+    public static let colorPaletteLilac200 = Color(argb: 0xFFD3CCEA)
+    public static let colorPalettePaper = Color(argb: 0xFFFAF8FF)
+    public static let colorPaletteLavender300 = Color(argb: 0xFFB69AFF)
+    public static let colorPaletteLavender500 = Color(argb: 0xFF9A7AE8)
+    public static let colorPaletteLavender700 = Color(argb: 0xFF7353BE)
     public static let colorPaletteGold300 = Color(argb: 0xFFE0B95E)
-    public static let colorPaletteGold500 = Color(argb: 0xFFC89B3C)
     public static let colorPaletteGold700 = Color(argb: 0xFF8A640F)
-    public static let colorPaletteViolet300 = Color(argb: 0xFFC5B2F2)
-    public static let colorPaletteViolet700 = Color(argb: 0xFF5B4BC4)
     public static let colorPaletteGreen300 = Color(argb: 0xFF6FD0A0)
     public static let colorPaletteGreen700 = Color(argb: 0xFF1F6F4A)
     public static let colorPaletteAmber300 = Color(argb: 0xFFE8B05A)
@@ -41,9 +41,10 @@ public enum YasoraCore {
     public static let space6: CGFloat = 32
     public static let space7: CGFloat = 48
     public static let space8: CGFloat = 64
-    public static let radiusSm: CGFloat = 6
-    public static let radiusMd: CGFloat = 12
-    public static let radiusLg: CGFloat = 20
+    public static let radiusSm: CGFloat = 12
+    public static let radiusMd: CGFloat = 18
+    public static let radiusLg: CGFloat = 24
+    public static let radiusXl: CGFloat = 32
     public static let radiusPill: CGFloat = 999
     public static let sizeTargetMin: CGFloat = 44
     public static let sizeTargetTv: CGFloat = 56
@@ -60,7 +61,7 @@ public enum YasoraCore {
     public static let fontSize2xl: CGFloat = 40
     public static let fontWeightRegular: Double = 400
     public static let fontWeightMedium: Double = 500
-    public static let fontWeightBold: Double = 650
+    public static let fontWeightBold: Double = 600
     public static let fontLineBody: Double = 1.5
     public static let fontLineTight: Double = 1.2
     public static let motionDurationFastMs: Double = 120
@@ -72,54 +73,58 @@ public enum YasoraCore {
     public static let zPopover: Double = 30
     public static let zDialog: Double = 40
     public static let zToast: Double = 50
-    public static let glassBlurSubtle: CGFloat = 8
-    public static let glassBlurBalanced: CGFloat = 16
-    public static let glassBlurStrong: CGFloat = 28
+    public static let glassBlurSubtle: CGFloat = 12
+    public static let glassBlurBalanced: CGFloat = 28
+    public static let glassBlurStrong: CGFloat = 40
     public static let glassSaturateSubtle: Double = 1.1
-    public static let glassSaturateBalanced: Double = 1.3
+    public static let glassSaturateBalanced: Double = 1.4
     public static let glassSaturateStrong: Double = 1.5
 }
 
 public enum YasoraDark {
-    public static let colorBg = Color(argb: 0xFF101116)
-    public static let colorSurface = Color(argb: 0xFF181B21)
-    public static let colorSurfaceRaised = Color(argb: 0xFF20242C)
-    public static let colorText = Color(argb: 0xFFF5F2EB)
-    public static let colorTextSecondary = Color(argb: 0xFFB4B9C6)
-    public static let colorTextMuted = Color(argb: 0xFF8D93A3)
+    public static let colorBg = Color(argb: 0xFF1B1A27)
+    public static let colorSurface = Color(argb: 0xFF222132)
+    public static let colorSurfaceRaised = Color(argb: 0xFF2B2A3E)
+    public static let colorText = Color(argb: 0xFFF4F1FB)
+    public static let colorTextSecondary = Color(argb: 0xFFBDB8D2)
+    public static let colorTextMuted = Color(argb: 0xFF9D98B4)
     public static let colorBorder = Color(argb: 0x1AFFFFFF)
-    public static let colorAccent = Color(argb: 0xFFC89B3C)
-    public static let colorAccentInk = Color(argb: 0xFF14100A)
+    public static let colorAccent = Color(argb: 0xFFB69AFF)
+    public static let colorAccentInk = Color(argb: 0xFF1B1A27)
     public static let colorOk = Color(argb: 0xFF6FD0A0)
     public static let colorWarn = Color(argb: 0xFFE8B05A)
     public static let colorErr = Color(argb: 0xFFF08A93)
     public static let colorInfo = Color(argb: 0xFF7DB4EE)
-    public static let colorFocus = Color(argb: 0xFFE0B95E)
-    public static let colorGlassSubtle = Color(argb: 0x99181B21)
-    public static let colorGlassBalanced = Color(argb: 0xD1181B21)
-    public static let colorGlassStrong = Color(argb: 0xF0181B21)
-    public static let colorGlassSolid = Color(argb: 0xFF1B1E25)
+    public static let colorFocus = Color(argb: 0xFFCDB8FF)
+    public static let colorAuroraA = Color(argb: 0x597353BE)
+    public static let colorAuroraB = Color(argb: 0x334A5BD4)
+    public static let colorGlassSubtle = Color(argb: 0x521B1A27)
+    public static let colorGlassBalanced = Color(argb: 0x701B1A27)
+    public static let colorGlassStrong = Color(argb: 0xB81B1A27)
+    public static let colorGlassSolid = Color(argb: 0xFF222132)
     public static let colorGlassEdge = Color(argb: 0x24FFFFFF)
 }
 
 public enum YasoraLight {
-    public static let colorBg = Color(argb: 0xFFF4F1EA)
-    public static let colorSurface = Color(argb: 0xFFFBFAF6)
+    public static let colorBg = Color(argb: 0xFFF3F0FA)
+    public static let colorSurface = Color(argb: 0xFFFAF8FF)
     public static let colorSurfaceRaised = Color(argb: 0xFFFFFFFF)
-    public static let colorText = Color(argb: 0xFF16171C)
-    public static let colorTextSecondary = Color(argb: 0xFF464B58)
-    public static let colorTextMuted = Color(argb: 0xFF5D6372)
-    public static let colorBorder = Color(argb: 0x2416171C)
-    public static let colorAccent = Color(argb: 0xFF8A640F)
+    public static let colorText = Color(argb: 0xFF1B1A27)
+    public static let colorTextSecondary = Color(argb: 0xFF4A4660)
+    public static let colorTextMuted = Color(argb: 0xFF5F5A78)
+    public static let colorBorder = Color(argb: 0x241B1A27)
+    public static let colorAccent = Color(argb: 0xFF7353BE)
     public static let colorAccentInk = Color(argb: 0xFFFFFFFF)
     public static let colorOk = Color(argb: 0xFF1F6F4A)
     public static let colorWarn = Color(argb: 0xFF8A5A0C)
     public static let colorErr = Color(argb: 0xFFA8323D)
     public static let colorInfo = Color(argb: 0xFF1F5FA8)
-    public static let colorFocus = Color(argb: 0xFF5B4BC4)
-    public static let colorGlassSubtle = Color(argb: 0xA6FBFAF6)
-    public static let colorGlassBalanced = Color(argb: 0xD9FBFAF6)
-    public static let colorGlassStrong = Color(argb: 0xF2FBFAF6)
-    public static let colorGlassSolid = Color(argb: 0xFFFBFAF6)
+    public static let colorFocus = Color(argb: 0xFF5A3FA0)
+    public static let colorAuroraA = Color(argb: 0x4DB69AFF)
+    public static let colorAuroraB = Color(argb: 0x337DB4EE)
+    public static let colorGlassSubtle = Color(argb: 0x52FAF8FF)
+    public static let colorGlassBalanced = Color(argb: 0x70FAF8FF)
+    public static let colorGlassStrong = Color(argb: 0xE0FAF8FF)
+    public static let colorGlassSolid = Color(argb: 0xFFFAF8FF)
     public static let colorGlassEdge = Color(argb: 0xCCFFFFFF)
 }

@@ -5,7 +5,7 @@ All visual changes to Yasora Jasmine Glass flow through one loop:
 ```text
 tokens/ or src/ edit
   -> npm run build
-  -> inspect in playground (http://127.0.0.1:8790/) via Orca browser
+  -> inspect in playground (http://127.0.0.1:8790/) in a browser
   -> npm run test:unit && npm run test:e2e (update snapshots intentionally if visual change is approved)
   -> npm run release -- <patch|minor|major>   (verifies tests, bumps version, updates CHANGELOG, regenerates docs/handoffs/)
   -> commit, tag, push private main (no public release / visibility change without owner approval)

@@ -4,7 +4,7 @@
 
 `@yasora/design-system` is currently a **private** repository (`Yasora-Labs/Yasora-Design-System`). Pin products to a specific git tag or commit SHA rather than floating on `main`.
 
-- Current baseline: `v0.1.0`
+- Current baseline: `v0.2.0` (Optical Glass). Optional `@yasora/design-system/products.css` selects a per-product accent via `data-product`; the five-variable override allow-list is unchanged.
 - Exports in `package.json`:
   - `@yasora/design-system/fonts/*` — self-hosted OFL font subsets (`fonts.css` + `.woff2`)
   - `@yasora/design-system/css/tokens.css` — generated CSS custom properties

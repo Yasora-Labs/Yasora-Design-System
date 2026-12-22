@@ -51,8 +51,8 @@ test('every token appears in CSS, Kotlin and Swift outputs', () => {
 });
 
 test('android XML: ARGB order and night theme', () => {
-  assert.match(read('dist/android/values-night/yasora_tokens.xml'), /<color name="yas_color_glass_balanced">#d1181b21<\/color>/);
-  assert.match(read('dist/android/values/yasora_tokens.xml'), /<color name="yas_color_bg">#f4f1ea<\/color>/);
+  assert.match(read('dist/android/values-night/yasora_tokens.xml'), /<color name="yas_color_glass_balanced">#701b1a27<\/color>/);
+  assert.match(read('dist/android/values/yasora_tokens.xml'), /<color name="yas_color_bg">#f3f0fa<\/color>/);
   assert.match(read('dist/android/values/yasora_tokens.xml'), /<dimen name="yas_size_target_min">44dp<\/dimen>/);
 });
 
@@ -75,7 +75,7 @@ for (const theme of ['dark', 'light']) {
 }
 
 test('override lint: allows product accent, rejects forbidden overrides', () => {
-  assert.deepEqual(lintCss(`[data-theme="dark"]{--yas-color-accent:#c89b3c;--yas-color-accent-ink:#14100a}`), []);
+  assert.deepEqual(lintCss(`[data-theme="dark"]{--yas-color-accent:#e0b95e;--yas-color-accent-ink:#1b1a27}`), []);
   assert.deepEqual(lintCss('[data-theme="dark"]{--yas-color-accent:#c5b2f2;--yas-color-accent-ink:#101116}[data-theme="light"]{--yas-color-accent:#5b4bc4;--yas-color-accent-ink:#fff}'), [], 'theme-scoped violet accent');
   assert.ok(lintCss(':root{--yas-color-accent:#c5b2f2}').some((e) => /light bg/.test(e)), 'unscoped lavender fails on light');
   assert.ok(lintCss(':root{--yas-color-err:#f00}').some((e) => /cannot be overridden/.test(e)));
@@ -85,4 +85,21 @@ test('override lint: allows product accent, rejects forbidden overrides', () => 
   assert.ok(lintCss('.yas-card{color:red !important}').length);
   assert.ok(lintCss(':root{--yas-color-accent:#ffffff;--yas-color-accent-ink:#f0f0f0}').some((e) => /4\.5/.test(e)));
   assert.ok(lintCss(':root{--yas-color-accent:#16171c}').some((e) => /dark bg/.test(e)));
+});
+
+test('products.css: every product accent passes contrast in its theme', () => {
+  const css = read('src/css/products.css').replace(/\/\*[\s\S]*?\*\//g, '');
+  const tk = json('dist/js/tokens.json');
+  const seen = {};
+  for (const m of css.matchAll(/([^{}@]+)\{([^{}]*--yas-color-accent:[^}]*)\}/g)) {
+    const prod = m[1].match(/data-product="(\w+)"/)[1];
+    const theme = /data-theme="light"|:not\(\[data-theme\]\)/.test(m[1]) ? 'light' : 'dark';
+    const accent = m[2].match(/--yas-color-accent:\s*(#\w+)/)[1], ink = m[2].match(/--yas-color-accent-ink:\s*(#\w+)/)[1];
+    assert.ok(contrast(accent, tk[theme]['color.bg']) >= 3, `${prod} ${theme} accent on bg`);
+    assert.ok(contrast(accent, tk[theme]['color.surface']) >= 3, `${prod} ${theme} accent on surface`);
+    assert.ok(contrast(ink, accent) >= 4.5, `${prod} ${theme} ink on accent`);
+    (seen[prod] ??= new Set()).add(theme);
+  }
+  assert.deepEqual(Object.keys(seen).sort(), ['yascareer', 'yasforma', 'yasguard', 'yasnava']);
+  for (const s of Object.values(seen)) assert.equal(s.size, 2, 'dark and light both defined');
 });

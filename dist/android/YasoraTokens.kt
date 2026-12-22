@@ -7,22 +7,22 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 object YasoraCore {
-    val colorPaletteInk950 = Color(0xFF0C0D10)
-    val colorPaletteInk900 = Color(0xFF101116)
-    val colorPaletteInk850 = Color(0xFF15171C)
-    val colorPaletteInk800 = Color(0xFF1B1E25)
-    val colorPaletteInk700 = Color(0xFF272B35)
-    val colorPaletteInk500 = Color(0xFF6F7685)
-    val colorPaletteInk300 = Color(0xFFA9AFBD)
-    val colorPaletteIvory50 = Color(0xFFF5F2EB)
-    val colorPaletteIvory100 = Color(0xFFECE8DE)
-    val colorPaletteIvory200 = Color(0xFFDCD6C8)
-    val colorPalettePaper = Color(0xFFFBFAF6)
+    val colorPaletteInk950 = Color(0xFF14131E)
+    val colorPaletteInk900 = Color(0xFF1B1A27)
+    val colorPaletteInk850 = Color(0xFF222132)
+    val colorPaletteInk800 = Color(0xFF2B2A3E)
+    val colorPaletteInk700 = Color(0xFF3A3852)
+    val colorPaletteInk500 = Color(0xFF7A7694)
+    val colorPaletteInk300 = Color(0xFFB3AEC8)
+    val colorPaletteLilac50 = Color(0xFFF4F1FB)
+    val colorPaletteLilac100 = Color(0xFFE8E3F5)
+    val colorPaletteLilac200 = Color(0xFFD3CCEA)
+    val colorPalettePaper = Color(0xFFFAF8FF)
+    val colorPaletteLavender300 = Color(0xFFB69AFF)
+    val colorPaletteLavender500 = Color(0xFF9A7AE8)
+    val colorPaletteLavender700 = Color(0xFF7353BE)
     val colorPaletteGold300 = Color(0xFFE0B95E)
-    val colorPaletteGold500 = Color(0xFFC89B3C)
     val colorPaletteGold700 = Color(0xFF8A640F)
-    val colorPaletteViolet300 = Color(0xFFC5B2F2)
-    val colorPaletteViolet700 = Color(0xFF5B4BC4)
     val colorPaletteGreen300 = Color(0xFF6FD0A0)
     val colorPaletteGreen700 = Color(0xFF1F6F4A)
     val colorPaletteAmber300 = Color(0xFFE8B05A)
@@ -40,9 +40,10 @@ object YasoraCore {
     val space6 = 32.dp
     val space7 = 48.dp
     val space8 = 64.dp
-    val radiusSm = 6.dp
-    val radiusMd = 12.dp
-    val radiusLg = 20.dp
+    val radiusSm = 12.dp
+    val radiusMd = 18.dp
+    val radiusLg = 24.dp
+    val radiusXl = 32.dp
     val radiusPill = 999.dp
     val sizeTargetMin = 44.dp
     val sizeTargetTv = 56.dp
@@ -59,7 +60,7 @@ object YasoraCore {
     val fontSize2xl = 40.sp
     val fontWeightRegular = 400f
     val fontWeightMedium = 500f
-    val fontWeightBold = 650f
+    val fontWeightBold = 600f
     val fontLineBody = 1.5f
     val fontLineTight = 1.2f
     const val motionDurationFastMs = 120
@@ -71,54 +72,58 @@ object YasoraCore {
     val zPopover = 30f
     val zDialog = 40f
     val zToast = 50f
-    val glassBlurSubtle = 8.dp
-    val glassBlurBalanced = 16.dp
-    val glassBlurStrong = 28.dp
+    val glassBlurSubtle = 12.dp
+    val glassBlurBalanced = 28.dp
+    val glassBlurStrong = 40.dp
     val glassSaturateSubtle = 1.1f
-    val glassSaturateBalanced = 1.3f
+    val glassSaturateBalanced = 1.4f
     val glassSaturateStrong = 1.5f
 }
 
 object YasoraDark {
-    val colorBg = Color(0xFF101116)
-    val colorSurface = Color(0xFF181B21)
-    val colorSurfaceRaised = Color(0xFF20242C)
-    val colorText = Color(0xFFF5F2EB)
-    val colorTextSecondary = Color(0xFFB4B9C6)
-    val colorTextMuted = Color(0xFF8D93A3)
+    val colorBg = Color(0xFF1B1A27)
+    val colorSurface = Color(0xFF222132)
+    val colorSurfaceRaised = Color(0xFF2B2A3E)
+    val colorText = Color(0xFFF4F1FB)
+    val colorTextSecondary = Color(0xFFBDB8D2)
+    val colorTextMuted = Color(0xFF9D98B4)
     val colorBorder = Color(0x1AFFFFFF)
-    val colorAccent = Color(0xFFC89B3C)
-    val colorAccentInk = Color(0xFF14100A)
+    val colorAccent = Color(0xFFB69AFF)
+    val colorAccentInk = Color(0xFF1B1A27)
     val colorOk = Color(0xFF6FD0A0)
     val colorWarn = Color(0xFFE8B05A)
     val colorErr = Color(0xFFF08A93)
     val colorInfo = Color(0xFF7DB4EE)
-    val colorFocus = Color(0xFFE0B95E)
-    val colorGlassSubtle = Color(0x99181B21)
-    val colorGlassBalanced = Color(0xD1181B21)
-    val colorGlassStrong = Color(0xF0181B21)
-    val colorGlassSolid = Color(0xFF1B1E25)
+    val colorFocus = Color(0xFFCDB8FF)
+    val colorAuroraA = Color(0x597353BE)
+    val colorAuroraB = Color(0x334A5BD4)
+    val colorGlassSubtle = Color(0x521B1A27)
+    val colorGlassBalanced = Color(0x701B1A27)
+    val colorGlassStrong = Color(0xB81B1A27)
+    val colorGlassSolid = Color(0xFF222132)
     val colorGlassEdge = Color(0x24FFFFFF)
 }
 
 object YasoraLight {
-    val colorBg = Color(0xFFF4F1EA)
-    val colorSurface = Color(0xFFFBFAF6)
+    val colorBg = Color(0xFFF3F0FA)
+    val colorSurface = Color(0xFFFAF8FF)
     val colorSurfaceRaised = Color(0xFFFFFFFF)
-    val colorText = Color(0xFF16171C)
-    val colorTextSecondary = Color(0xFF464B58)
-    val colorTextMuted = Color(0xFF5D6372)
-    val colorBorder = Color(0x2416171C)
-    val colorAccent = Color(0xFF8A640F)
+    val colorText = Color(0xFF1B1A27)
+    val colorTextSecondary = Color(0xFF4A4660)
+    val colorTextMuted = Color(0xFF5F5A78)
+    val colorBorder = Color(0x241B1A27)
+    val colorAccent = Color(0xFF7353BE)
     val colorAccentInk = Color(0xFFFFFFFF)
     val colorOk = Color(0xFF1F6F4A)
     val colorWarn = Color(0xFF8A5A0C)
     val colorErr = Color(0xFFA8323D)
     val colorInfo = Color(0xFF1F5FA8)
-    val colorFocus = Color(0xFF5B4BC4)
-    val colorGlassSubtle = Color(0xA6FBFAF6)
-    val colorGlassBalanced = Color(0xD9FBFAF6)
-    val colorGlassStrong = Color(0xF2FBFAF6)
-    val colorGlassSolid = Color(0xFFFBFAF6)
+    val colorFocus = Color(0xFF5A3FA0)
+    val colorAuroraA = Color(0x4DB69AFF)
+    val colorAuroraB = Color(0x337DB4EE)
+    val colorGlassSubtle = Color(0x52FAF8FF)
+    val colorGlassBalanced = Color(0x70FAF8FF)
+    val colorGlassStrong = Color(0xE0FAF8FF)
+    val colorGlassSolid = Color(0xFFFAF8FF)
     val colorGlassEdge = Color(0xCCFFFFFF)
 }

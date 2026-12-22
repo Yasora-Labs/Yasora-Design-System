@@ -49,4 +49,4 @@ Inspect every token, theme (`dark` / `light`), direction (`ltr` / `rtl`), glass 
 
 ## Visual QA note
 
-Automated visual-regression and axe tests inside this repository use headless Playwright as CI test tooling (an explicit, narrow owner exception). Manual/owner visual QA uses the Orca embedded browser at `http://127.0.0.1:8790/`.
+Automated visual-regression and axe tests inside this repository use headless Playwright as CI test tooling only. Manual visual QA uses a regular browser at `http://127.0.0.1:8790/`.

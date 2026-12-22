@@ -9,6 +9,9 @@ de.dataset.theme = q.get('theme') ?? 'dark';
 de.dir = q.get('dir') ?? 'ltr';
 de.lang = q.get('lang') ?? 'en';
 de.dataset.glass = q.get('glass') ?? 'balanced';
+const PRODUCTS = ['yasnava', 'yascareer', 'yasguard', 'yasforma'];
+const product = q.get('product') || PRODUCTS.find((p) => s.startsWith(p));
+if (product) de.dataset.product = product;
 if (q.get('profile') === 'tv') de.dataset.profile = 'tv';
 
 const ic = (n, extra = '') => `<svg class="yas-icon" aria-hidden="true" ${extra}><use href="/dist/icons/sprite.svg#${n}"/></svg>`;

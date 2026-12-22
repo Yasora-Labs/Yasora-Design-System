@@ -2,22 +2,22 @@
   "color": {
     "palette": {
       "$type": "color",
-      "ink-950": { "$value": "#0c0d10" },
-      "ink-900": { "$value": "#101116" },
-      "ink-850": { "$value": "#15171c" },
-      "ink-800": { "$value": "#1b1e25" },
-      "ink-700": { "$value": "#272b35" },
-      "ink-500": { "$value": "#6f7685" },
-      "ink-300": { "$value": "#a9afbd" },
-      "ivory-50": { "$value": "#f5f2eb" },
-      "ivory-100": { "$value": "#ece8de" },
-      "ivory-200": { "$value": "#dcd6c8" },
-      "paper": { "$value": "#fbfaf6" },
+      "ink-950": { "$value": "#14131e" },
+      "ink-900": { "$value": "#1b1a27", "$description": "Obsidian: the Optical Glass base." },
+      "ink-850": { "$value": "#222132" },
+      "ink-800": { "$value": "#2b2a3e" },
+      "ink-700": { "$value": "#3a3852" },
+      "ink-500": { "$value": "#7a7694" },
+      "ink-300": { "$value": "#b3aec8" },
+      "lilac-50": { "$value": "#f4f1fb" },
+      "lilac-100": { "$value": "#e8e3f5" },
+      "lilac-200": { "$value": "#d3ccea" },
+      "paper": { "$value": "#faf8ff" },
+      "lavender-300": { "$value": "#b69aff" },
+      "lavender-500": { "$value": "#9a7ae8" },
+      "lavender-700": { "$value": "#7353be" },
       "gold-300": { "$value": "#e0b95e" },
-      "gold-500": { "$value": "#c89b3c" },
       "gold-700": { "$value": "#8a640f" },
-      "violet-300": { "$value": "#c5b2f2" },
-      "violet-700": { "$value": "#5b4bc4" },
       "green-300": { "$value": "#6fd0a0" },
       "green-700": { "$value": "#1f6f4a" },
       "amber-300": { "$value": "#e8b05a" },
@@ -35,7 +35,7 @@
   },
   "radius": {
     "$type": "dimension",
-    "sm": { "$value": "6px" }, "md": { "$value": "12px" }, "lg": { "$value": "20px" }, "pill": { "$value": "999px" }
+    "sm": { "$value": "12px" }, "md": { "$value": "18px" }, "lg": { "$value": "24px" }, "xl": { "$value": "32px" }, "pill": { "$value": "999px" }
   },
   "size": {
     "$type": "dimension",
@@ -53,7 +53,7 @@
       "$type": "dimension",
       "xs": { "$value": "12px" }, "sm": { "$value": "14px" }, "md": { "$value": "16px" }, "lg": { "$value": "20px" }, "xl": { "$value": "28px" }, "2xl": { "$value": "40px" }
     },
-    "weight": { "$type": "number", "regular": { "$value": 400 }, "medium": { "$value": 500 }, "bold": { "$value": 650 } },
+    "weight": { "$type": "number", "regular": { "$value": 400 }, "medium": { "$value": 500 }, "bold": { "$value": 600 } },
     "line": { "$type": "number", "body": { "$value": 1.5 }, "tight": { "$value": 1.2 } }
   },
   "motion": {
@@ -62,7 +62,7 @@
   },
   "z": { "$type": "number", "sticky": { "$value": 10 }, "popover": { "$value": 30 }, "dialog": { "$value": 40 }, "toast": { "$value": 50 } },
   "glass": {
-    "blur": { "$type": "dimension", "subtle": { "$value": "8px" }, "balanced": { "$value": "16px" }, "strong": { "$value": "28px" } },
-    "saturate": { "$type": "number", "subtle": { "$value": 1.1 }, "balanced": { "$value": 1.3 }, "strong": { "$value": 1.5 } }
+    "blur": { "$type": "dimension", "subtle": { "$value": "12px" }, "balanced": { "$value": "28px" }, "strong": { "$value": "40px" } },
+    "saturate": { "$type": "number", "subtle": { "$value": 1.1 }, "balanced": { "$value": 1.4 }, "strong": { "$value": 1.5 } }
   }
 }

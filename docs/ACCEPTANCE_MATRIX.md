@@ -1,7 +1,7 @@
-# Acceptance Matrix — Yasora Jasmine Glass (`v0.1.0`)
+# Acceptance Matrix — Yasora Jasmine Glass (`v0.2.0`)
 
 Allowed statuses ONLY: `PASS`, `FAIL`, `BLOCKED`, `NOT TESTED`, `NOT APPLICABLE`.
-Evidence directory: `docs/evidence/` (Orca embedded browser screenshots + playground log) and `tests/e2e/__snapshots__/` (80 Playwright CI visual-regression baselines).
+Evidence directory: `docs/evidence/` (browser screenshots + playground log) and `tests/e2e/__snapshots__/` (80 Playwright CI visual-regression baselines).
 
 | Platform / Scope | Implementation | Build | Installation | Launch | Core functionality | UI/responsiveness | Accessibility | Security/privacy | Regression tests | Upgrade compatibility | Backup/recovery | Physical-device | Independent QA | Owner acceptance |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16,5 +16,5 @@ Evidence directory: `docs/evidence/` (Orca embedded browser screenshots + playgr
 Evidence notes:
 - Unit tests (`npm run test:unit`): 14/14 PASS (schema, theme parity, reproducible build, CSS/Kotlin/Swift coverage, Android ARGB order, WCAG AA contrast, override lint, JSDOM components).
 - Playwright CI tooling (`npm run test:e2e`, narrow owner exception): 148/148 PASS (60 axe WCAG2A/2AA/2.1AA/best-practice, 8 behaviour incl. TV D-pad + solid glass + RTL + reduced motion + zero cross-origin fonts, 80 visual regression snapshots across dark/light × LTR/RTL × phone/tablet/desktop/TV).
-- Manual Orca embedded browser QA on `http://127.0.0.1:8790/`: 4 screenshots saved in `docs/evidence/orca-01..04-*.png` and inspected; caught and fixed desktop toolbar wrap and RTL player HUD timestamp bidi order (`12:04 / 48:20`).
+- Manual browser QA on `http://127.0.0.1:8790/`: 4 screenshots saved in `docs/evidence/evidence-01..04-*.png` and inspected; caught and fixed desktop toolbar wrap and RTL player HUD timestamp bidi order (`12:04 / 48:20`).
 - Android/iOS/Desktop native builds, physical devices, independent QA, product worker integrations, and owner acceptance remain `NOT TESTED`.

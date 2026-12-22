@@ -2,6 +2,15 @@
 
 All notable changes to `@yasora/design-system` follow Semantic Versioning.
 
+## v0.2.0 (2026-12-22)
+
+- **Optical Glass look** replaces the v0.1 ink/ivory/gold palette: obsidian `#1b1a27`, lavender `#b69aff` (dark) / `#7353be` (light), 44% glass (`glass-balanced`), 28px blur, aurora backdrop (`.yas-aurora`, tokens `color.aurora-a|b`), radii 12/18/24/32 (`radius.sm|md|lg|xl`). Heading weight is now 600.
+- **Per-product accent**: `src/css/products.css` (`data-product="yasnava|yascareer|yasguard|yasforma"`) changes only `--yas-color-accent` and `--yas-color-accent-ink`, contrast-tested in both themes.
+- Playground gains a product-accent switch and the aurora backdrop; all visual baselines regenerated; evidence screenshots refreshed.
+- Palette keys renamed: `ivory-*` to `lilac-*`, `violet-*` and `gold-500` replaced by `lavender-*` (`gold-300|700` kept for YasCareer).
+- Security: removed internal tooling names from docs and config (F-01) and verified no absolute local paths remain in docs or scripts (F-02).
+- Breaking for consumers: re-pin to `v0.2.0` and re-check any overrides, because surfaces, radii and glass opacity all change.
+
 ## v0.1.0 (2026-12-22)
 
 - Initial canonical release of **Yasora Jasmine Glass** (private repository).

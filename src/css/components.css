@@ -1,4 +1,4 @@
-/* Yasora Jasmine Glass components v0.1. Logical properties only (RTL-safe). Each state is styled: hover, focus-visible, active, disabled, loading, error. */
+/* Yasora Jasmine Glass components v0.2 (Optical Glass). Logical properties only (RTL-safe). Each state is styled: hover, focus-visible, active, disabled, loading, error. */
 .yas-btn {
   display: inline-flex; align-items: center; justify-content: center; gap: var(--yas-space-2); min-block-size: var(--yas-target); padding-inline: var(--yas-space-4);
   border: 1px solid var(--yas-color-border); border-radius: var(--yas-radius-pill); background: transparent; color: var(--yas-color-text);
@@ -53,10 +53,10 @@
 
 /* Click-only, single-open popover (see yas-popover) */
 .yas-popover { position: relative; display: inline-block; }
-.yas-popover__panel { position: absolute; inset-block-start: calc(100% + 8px); inset-inline-start: 0; z-index: var(--yas-z-popover); min-inline-size: 220px; padding: var(--yas-space-3); border-radius: var(--yas-radius-md); background: var(--yas-glass-bg); border: 1px solid var(--yas-color-glass-edge); box-shadow: var(--yas-shadow-popover); -webkit-backdrop-filter: blur(var(--yas-glass-blur)) saturate(var(--yas-glass-sat)); backdrop-filter: blur(var(--yas-glass-blur)) saturate(var(--yas-glass-sat)); }
+.yas-popover__panel { position: absolute; inset-block-start: calc(100% + 8px); inset-inline-start: 0; z-index: var(--yas-z-popover); min-inline-size: 220px; padding: var(--yas-space-3); border-radius: var(--yas-radius-lg); background: var(--yas-glass-bg); border: 1px solid var(--yas-color-glass-edge); box-shadow: var(--yas-shadow-popover); -webkit-backdrop-filter: blur(var(--yas-glass-blur)) saturate(var(--yas-glass-sat)); backdrop-filter: blur(var(--yas-glass-blur)) saturate(var(--yas-glass-sat)); }
 
 /* Dialog (native <dialog>) */
-.yas-dialog { border: 1px solid var(--yas-color-glass-edge); border-radius: var(--yas-radius-lg); background: var(--yas-color-surface-raised); color: var(--yas-color-text); padding: var(--yas-space-5); max-inline-size: min(480px, calc(100vw - 32px)); box-shadow: var(--yas-shadow-popover); }
+.yas-dialog { border: 1px solid var(--yas-color-glass-edge); border-radius: var(--yas-radius-xl); background: var(--yas-color-surface-raised); color: var(--yas-color-text); padding: var(--yas-space-5); max-inline-size: min(480px, calc(100vw - 32px)); box-shadow: var(--yas-shadow-popover); }
 .yas-dialog::backdrop { background: #000000a6; }
 .yas-dialog__actions { display: flex; justify-content: flex-end; gap: var(--yas-space-2); margin-block-start: var(--yas-space-5); }
 
