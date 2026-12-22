@@ -1,0 +1,38 @@
+.pv-page { padding: var(--yas-space-5); max-inline-size: 1400px; margin-inline: auto; }
+.pv-title { font-size: var(--yas-font-size-xl); font-weight: var(--yas-font-weight-bold); margin-block: 0 var(--yas-space-2); }
+.pv-lead { color: var(--yas-color-text-secondary); font-size: var(--yas-font-size-sm); margin-block: 0 var(--yas-space-5); max-inline-size: 68ch; }
+.pv-sec { margin-block-end: var(--yas-space-6); }
+.pv-sec > h2 { font-size: var(--yas-font-size-lg); font-weight: var(--yas-font-weight-medium); margin-block: 0 var(--yas-space-2); }
+.pv-sec > h3 { font-size: var(--yas-font-size-sm); font-weight: var(--yas-font-weight-medium); color: var(--yas-color-text-secondary); margin-block: var(--yas-space-3) var(--yas-space-2); }
+.pv-swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: var(--yas-space-3); }
+.pv-sw { display: grid; gap: var(--yas-space-1); font-size: var(--yas-font-size-xs); }
+.pv-sw i { block-size: 48px; border-radius: var(--yas-radius-sm); border: 1px solid var(--yas-color-border); }
+.pv-sw code { color: var(--yas-color-text-muted); font-variant-numeric: tabular-nums; }
+.pv-row { display: flex; flex-wrap: wrap; gap: var(--yas-space-3); align-items: center; margin-block-end: var(--yas-space-3); }
+.pv-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--yas-space-4); align-items: start; }
+/* Studio backdrop with architectural bands to verify glass refraction honestly without decorative blobs. */
+.pv-backdrop {
+  display: flex; flex-wrap: wrap; gap: var(--yas-space-4); padding: var(--yas-space-5); border-radius: var(--yas-radius-lg);
+  border: 1px solid var(--yas-color-border);
+  background:
+    repeating-linear-gradient(120deg, color-mix(in srgb, var(--yas-color-palette-gold-500) 24%, transparent) 0 40px, transparent 40px 84px),
+    linear-gradient(135deg, var(--yas-color-palette-ink-800), var(--yas-color-palette-ink-950) 58%, var(--yas-color-palette-ink-700));
+  min-block-size: 188px; align-items: center;
+}
+.pv-tall { min-block-size: 360px; align-items: end; justify-content: center; }
+.pv-glass { padding: var(--yas-space-4); display: grid; gap: var(--yas-space-1); min-inline-size: 164px; }
+.pv-glass-meta { font-size: var(--yas-font-size-xs); color: var(--yas-color-text-secondary); font-variant-numeric: tabular-nums; }
+.pv-player { inline-size: 100%; display: grid; justify-items: center; }
+.pv-top { display: flex; align-items: center; justify-content: space-between; gap: var(--yas-space-3); padding: var(--yas-space-3) var(--yas-space-5); border-block-end: 1px solid var(--yas-color-border); flex-wrap: wrap; background: var(--yas-color-surface); }
+.pv-mark { display: inline-flex; align-items: center; gap: var(--yas-space-2); color: var(--yas-color-text); font-weight: var(--yas-font-weight-medium); }
+.pv-mark .yas-icon { inline-size: 24px; block-size: 24px; }
+.pv-app { border: 1px solid var(--yas-color-border); border-radius: var(--yas-radius-lg); overflow: clip; background: var(--yas-color-bg); }
+.pv-main { padding: var(--yas-space-5); }
+.pv-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: var(--yas-space-3); }
+.pv-kpi-val { font-size: var(--yas-font-size-xl); font-weight: var(--yas-font-weight-bold); margin-block-start: var(--yas-space-1); }
+.pv-kpi-delta { font-size: var(--yas-font-size-xs); color: var(--yas-color-text-muted); margin-block-start: var(--yas-space-1); }
+.pv-split { display: grid; grid-template-columns: 1fr 1fr; gap: var(--yas-space-4); }
+.pv-type { padding-block: var(--yas-space-2); border-block-end: 1px solid var(--yas-color-border); }
+.pv-type:last-child { border-block-end: 0; }
+.pv-pre { white-space: pre-wrap; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; line-height: 1.5; color: var(--yas-color-text-secondary); margin: var(--yas-space-2) 0 0; }
+@media (max-width: 700px) { .pv-split { grid-template-columns: 1fr; } .pv-page { padding: var(--yas-space-3); } .pv-main { padding: var(--yas-space-3); } .yas-grid-media { grid-template-columns: repeat(2, 1fr); } }

@@ -1,0 +1,29 @@
+Yasora Design System font notices (SIL OFL 1.1)
+====================================================
+
+Inter (4.1) — Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter) — https://github.com/rsms/inter/releases/tag/v4.1
+Vazirmatn (33.003) — Copyright 2022 The Vazirmatn Project Authors (https://github.com/rastikerdar/vazirmatn) — https://github.com/rastikerdar/vazirmatn/releases/tag/v33.003
+Noto Sans Arabic (main) — Copyright 2024 The Noto Project Authors (https://github.com/notofonts/arabic) — https://github.com/notofonts/arabic
+Noto Sans Devanagari (main) — Copyright 2024 The Noto Project Authors (https://github.com/notofonts/devanagari) — https://github.com/notofonts/devanagari
+Noto Sans Bengali (main) — Copyright 2024 The Noto Project Authors (https://github.com/notofonts/bengali) — https://github.com/notofonts/bengali
+Noto Sans Gurmukhi (main) — Copyright 2024 The Noto Project Authors (https://github.com/notofonts/gurmukhi) — https://github.com/notofonts/gurmukhi
+Noto Sans Tamil (main) — Copyright 2024 The Noto Project Authors (https://github.com/notofonts/tamil) — https://github.com/notofonts/tamil
+Noto Sans Telugu (main) — Copyright 2024 The Noto Project Authors (https://github.com/notofonts/telugu) — https://github.com/notofonts/telugu
+Noto Sans Thai (main) — Copyright 2024 The Noto Project Authors (https://github.com/notofonts/thai) — https://github.com/notofonts/thai
+Noto Sans Hebrew (main) — Copyright 2024 The Noto Project Authors (https://github.com/notofonts/hebrew) — https://github.com/notofonts/hebrew
+Noto Sans Gujarati (main) — Copyright 2024 The Noto Project Authors (https://github.com/notofonts/gujarati) — https://github.com/notofonts/gujarati
+Noto Sans Kannada (main) — Copyright 2024 The Noto Project Authors (https://github.com/notofonts/kannada) — https://github.com/notofonts/kannada
+Noto Sans Malayalam (main) — Copyright 2024 The Noto Project Authors (https://github.com/notofonts/malayalam) — https://github.com/notofonts/malayalam
+Noto Sans Sinhala (main) — Copyright 2024 The Noto Project Authors (https://github.com/notofonts/sinhala) — https://github.com/notofonts/sinhala
+Noto Sans Myanmar (main) — Copyright 2024 The Noto Project Authors (https://github.com/notofonts/myanmar) — https://github.com/notofonts/myanmar
+Noto Sans Khmer (main) — Copyright 2024 The Noto Project Authors (https://github.com/notofonts/khmer) — https://github.com/notofonts/khmer
+Noto Sans Lao (main) — Copyright 2024 The Noto Project Authors (https://github.com/notofonts/lao) — https://github.com/notofonts/lao
+Noto Sans Armenian (main) — Copyright 2024 The Noto Project Authors (https://github.com/notofonts/armenian) — https://github.com/notofonts/armenian
+Noto Sans Georgian (main) — Copyright 2024 The Noto Project Authors (https://github.com/notofonts/georgian) — https://github.com/notofonts/georgian
+Noto Sans Ethiopic (main) — Copyright 2024 The Noto Project Authors (https://github.com/notofonts/ethiopic) — https://github.com/notofonts/ethiopic
+Noto Sans SC (2.004) — Copyright 2023 The Noto Project Authors (https://github.com/notofonts/noto-cjk) — https://github.com/notofonts/noto-cjk
+Noto Sans TC (2.004) — Copyright 2023 The Noto Project Authors (https://github.com/notofonts/noto-cjk) — https://github.com/notofonts/noto-cjk
+Noto Sans JP (2.004) — Copyright 2023 The Noto Project Authors (https://github.com/notofonts/noto-cjk) — https://github.com/notofonts/noto-cjk
+Noto Sans KR (2.004) — Copyright 2023 The Noto Project Authors (https://github.com/notofonts/noto-cjk) — https://github.com/notofonts/noto-cjk
+
+Full licence text: OFL-1.1.txt

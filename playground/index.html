@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yasora Jasmine Glass: playground</title>
+<link rel="stylesheet" href="/src/fonts/fonts.css">
+<link rel="stylesheet" href="/dist/css/tokens.css">
+<link rel="stylesheet" href="/src/css/base.css">
+<link rel="stylesheet" href="/src/css/components.css">
+<style>
+  body { display: grid; grid-template-rows: auto 1fr; block-size: 100vh; }
+  .bar { display: flex; flex-wrap: wrap; gap: var(--yas-space-2) var(--yas-space-3); align-items: end; padding: var(--yas-space-2) var(--yas-space-4); border-block-end: 1px solid var(--yas-color-border); background: var(--yas-color-surface); }
+  .bar .yas-field { min-inline-size: 92px; }
+  .bar .yas-select { min-block-size: 36px; padding-inline: var(--yas-space-2); font-size: var(--yas-font-size-sm); }
+  .bar .yas-label { font-size: var(--yas-font-size-xs); }
+  .bar .sec-pick { display: none; }
+  .brand { display: flex; align-items: center; gap: var(--yas-space-2); font-weight: var(--yas-font-weight-bold); margin-inline-end: auto; color: var(--yas-color-text); white-space: nowrap; align-self: center; }
+  .brand svg { inline-size: 24px; block-size: 24px; }
+  .body { display: grid; grid-template-columns: 232px 1fr; min-block-size: 0; }
+  .side { overflow: auto; }
+  .stage { min-block-size: 0; overflow: auto; display: grid; justify-items: center; align-items: start; padding: var(--yas-space-4); background: var(--yas-color-bg); }
+  iframe { border: 1px solid var(--yas-color-border); border-radius: var(--yas-radius-md); background: var(--yas-color-bg); block-size: 100%; inline-size: 100%; min-block-size: 560px; }
+  @media (max-width: 820px) {
+    .body { grid-template-columns: 1fr; }
+    .side { display: none; }
+    .bar .sec-pick { display: grid; min-inline-size: 180px; }
+  }
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="brand">
+    <svg role="img" aria-label="Yasora Jasmine Glass"><use href="/dist/icons/sprite.svg#jasmine-mark"/></svg>
+    <span>Yasora Jasmine Glass</span>
+    <span class="yas-badge yas-badge--neutral yas-num" id="ver">v0.1.0</span>
+  </div>
+  <label class="yas-field sec-pick"><span class="yas-label">Section</span><select class="yas-select" id="sec"></select></label>
+  <label class="yas-field"><span class="yas-label">Theme</span><select class="yas-select" id="theme"><option value="dark">Dark</option><option value="light">Light</option></select></label>
+  <label class="yas-field"><span class="yas-label">Direction</span><select class="yas-select" id="dir"><option value="ltr">LTR</option><option value="rtl">RTL</option></select></label>
+  <label class="yas-field"><span class="yas-label">Glass</span><select class="yas-select" id="glass"><option value="balanced">Balanced</option><option value="subtle">Subtle</option><option value="strong">Strong</option><option value="solid">Solid</option></select></label>
+  <label class="yas-field"><span class="yas-label">Viewport</span><select class="yas-select" id="vp"><option value="full">Full</option><option value="1280">Desktop 1280</option><option value="820">Tablet 820</option><option value="390">Phone 390</option><option value="1920">TV 1920</option></select></label>
+  <label class="yas-field"><span class="yas-label">Language</span><select class="yas-select" id="lang"><option value="en">English</option><option value="de">Deutsch</option><option value="fa">فارسی</option><option value="ar">العربية</option><option value="hi">हिन्दी</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="zh">中文</option><option value="th">ไทย</option><option value="he">עברית</option></select></label>
+</header>
+<div class="body">
+  <nav class="yas-sidebar side" aria-label="Sections" id="nav"></nav>
+  <main class="stage" id="stage"><iframe id="frame" title="Preview"></iframe></main>
+</div>
+<script type="module">
+const sections = [
+  ['colors', 'Colors'],
+  ['type', 'Typography'],
+  ['glass', 'Glass and elevation'],
+  ['buttons', 'Buttons and forms'],
+  ['cards', 'Cards and popover'],
+  ['navigation', 'Navigation and tabs'],
+  ['overlays', 'Dialog, menu, toast'],
+  ['data', 'Tables and filters'],
+  ['states', 'Loading, empty, error'],
+  ['languages', 'Language sampler'],
+  ['yasnava-browse', 'Product: media browse'],
+  ['yasnava-player', 'Product: player HUD'],
+  ['yascareer', 'Product: dashboard'],
+  ['yasguard', 'Product: status table'],
+  ['yasforma', 'Product: convert preview'],
+];
+const q = new URLSearchParams(location.search);
+const st = {
+  s: q.get('s') ?? 'colors',
+  theme: q.get('theme') ?? 'dark',
+  dir: q.get('dir') ?? 'ltr',
+  glass: q.get('glass') ?? 'balanced',
+  vp: q.get('vp') ?? 'full',
+  lang: q.get('lang') ?? 'en',
+};
+const nav = document.getElementById('nav');
+const secSel = document.getElementById('sec');
+nav.innerHTML = sections.map(([k, t]) => `<a class="yas-nav__item" href="#${k}" data-s="${k}">${t}</a>`).join('');
+secSel.innerHTML = sections.map(([k, t]) => `<option value="${k}">${t}</option>`).join('');
+for (const k of ['theme', 'dir', 'glass', 'vp', 'lang']) document.getElementById(k).value = st[k];
+secSel.value = st.s;
+
+function render() {
+  document.documentElement.dataset.theme = st.theme;
+  document.documentElement.dir = st.dir;
+  nav.querySelectorAll('a').forEach((a) => {
+    if (a.dataset.s === st.s) a.setAttribute('aria-current', 'page');
+    else a.removeAttribute('aria-current');
+  });
+  secSel.value = st.s;
+  const f = document.getElementById('frame');
+  f.style.maxInlineSize = st.vp === 'full' ? 'none' : st.vp + 'px';
+  f.src = `/playground/preview.html?${new URLSearchParams({ s: st.s, theme: st.theme, dir: st.dir, glass: st.glass, lang: st.lang, profile: st.vp === '1920' ? 'tv' : 'web' })}`;
+  history.replaceState(null, '', '?' + new URLSearchParams(st));
+}
+nav.addEventListener('click', (e) => {
+  const a = e.target.closest('a');
+  if (!a) return;
+  e.preventDefault();
+  st.s = a.dataset.s;
+  render();
+});
+secSel.addEventListener('change', (e) => { st.s = e.target.value; render(); });
+for (const k of ['theme', 'dir', 'glass', 'vp', 'lang']) {
+  document.getElementById(k).addEventListener('change', (e) => { st[k] = e.target.value; render(); });
+}
+render();
+</script>
+</body>
+</html>

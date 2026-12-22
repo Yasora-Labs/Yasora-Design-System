@@ -1,0 +1,42 @@
+{
+  "name": "@yasora/design-system",
+  "version": "0.1.0",
+  "description": "Yasora Jasmine Glass: the official Yasora Labs design system",
+  "scripts": {
+    "build": "node scripts/build-tokens.mjs && node scripts/build-icons.mjs",
+    "test": "npm run build && npm run test:unit && npm run test:e2e",
+    "test:unit": "node --test tests/*.test.mjs",
+    "test:e2e": "playwright test",
+    "test:e2e:update": "playwright test --update-snapshots",
+    "lint:overrides": "node scripts/lint-overrides.mjs",
+    "serve": "node scripts/serve.mjs",
+    "release": "node scripts/release.mjs",
+    "propagate": "node scripts/propagate.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yasora-Labs/Yasora-Design-System.git"
+  },
+  "license": "UNLICENSED",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Yasora-Labs/Yasora-Design-System/issues"
+  },
+  "homepage": "https://github.com/Yasora-Labs/Yasora-Design-System#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "axe-core": "^4.14.1",
+    "jsdom": "^31.3.0",
+    "style-dictionary": "^5.8.1"
+  },
+  "private": true,
+  "exports": {
+    "./css/*": "./dist/css/*",
+    "./tokens": "./dist/js/tokens.js",
+    "./components": "./src/components/index.js",
+    "./base.css": "./src/css/base.css",
+    "./components.css": "./src/css/components.css",
+    "./fonts/*": "./src/fonts/*",
+    "./icons/*": "./dist/icons/*"
+  }
+}

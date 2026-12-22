@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yasora Jasmine Glass: preview</title>
+<script>
+  (function () {
+    var q = new URLSearchParams(location.search);
+    var de = document.documentElement;
+    de.dataset.theme = q.get('theme') || 'dark';
+    de.dir = q.get('dir') || 'ltr';
+    de.lang = q.get('lang') || 'en';
+    de.dataset.glass = q.get('glass') || 'balanced';
+    if (q.get('profile') === 'tv') de.dataset.profile = 'tv';
+  })();
+</script>
+<link rel="stylesheet" href="/src/fonts/fonts.css">
+<link rel="stylesheet" href="/dist/css/tokens.css">
+<link rel="stylesheet" href="/src/css/base.css">
+<link rel="stylesheet" href="/src/css/components.css">
+<link rel="stylesheet" href="/playground/preview.css">
+</head>
+<body>
+<div id="root"></div>
+<script type="module" src="/playground/preview.js"></script>
+</body>
+</html>

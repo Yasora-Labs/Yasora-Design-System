@@ -1,0 +1,25 @@
+{
+  "color": {
+    "$type": "color",
+    "bg": { "$value": "#f4f1ea" },
+    "surface": { "$value": "#fbfaf6" },
+    "surface-raised": { "$value": "#ffffff" },
+    "text": { "$value": "#16171c" },
+    "text-secondary": { "$value": "#464b58" },
+    "text-muted": { "$value": "#5d6372" },
+    "border": { "$value": "#16171c24" },
+    "accent": { "$value": "#8a640f" },
+    "accent-ink": { "$value": "#ffffff" },
+    "ok": { "$value": "#1f6f4a" },
+    "warn": { "$value": "#8a5a0c" },
+    "err": { "$value": "#a8323d" },
+    "info": { "$value": "#1f5fa8" },
+    "focus": { "$value": "#5b4bc4" },
+    "glass-subtle": { "$value": "#fbfaf6a6" },
+    "glass-balanced": { "$value": "#fbfaf6d9" },
+    "glass-strong": { "$value": "#fbfaf6f2" },
+    "glass-solid": { "$value": "#fbfaf6", "$description": "Opaque fallback used when backdrop-filter is unsupported, disabled or too costly (TV)." },
+    "glass-edge": { "$value": "#ffffffcc" }
+  },
+  "shadow": { "card": { "$value": "0 8px 24px #16171c14" }, "popover": { "$value": "0 16px 48px #16171c29" } }
+}

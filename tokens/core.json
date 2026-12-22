@@ -1,0 +1,68 @@
+{
+  "color": {
+    "palette": {
+      "$type": "color",
+      "ink-950": { "$value": "#0c0d10" },
+      "ink-900": { "$value": "#101116" },
+      "ink-850": { "$value": "#15171c" },
+      "ink-800": { "$value": "#1b1e25" },
+      "ink-700": { "$value": "#272b35" },
+      "ink-500": { "$value": "#6f7685" },
+      "ink-300": { "$value": "#a9afbd" },
+      "ivory-50": { "$value": "#f5f2eb" },
+      "ivory-100": { "$value": "#ece8de" },
+      "ivory-200": { "$value": "#dcd6c8" },
+      "paper": { "$value": "#fbfaf6" },
+      "gold-300": { "$value": "#e0b95e" },
+      "gold-500": { "$value": "#c89b3c" },
+      "gold-700": { "$value": "#8a640f" },
+      "violet-300": { "$value": "#c5b2f2" },
+      "violet-700": { "$value": "#5b4bc4" },
+      "green-300": { "$value": "#6fd0a0" },
+      "green-700": { "$value": "#1f6f4a" },
+      "amber-300": { "$value": "#e8b05a" },
+      "amber-700": { "$value": "#8a5a0c" },
+      "red-300": { "$value": "#f08a93" },
+      "red-700": { "$value": "#a8323d" },
+      "blue-300": { "$value": "#7db4ee" },
+      "blue-700": { "$value": "#1f5fa8" }
+    }
+  },
+  "space": {
+    "$type": "dimension",
+    "0": { "$value": "0px" }, "1": { "$value": "4px" }, "2": { "$value": "8px" }, "3": { "$value": "12px" },
+    "4": { "$value": "16px" }, "5": { "$value": "24px" }, "6": { "$value": "32px" }, "7": { "$value": "48px" }, "8": { "$value": "64px" }
+  },
+  "radius": {
+    "$type": "dimension",
+    "sm": { "$value": "6px" }, "md": { "$value": "12px" }, "lg": { "$value": "20px" }, "pill": { "$value": "999px" }
+  },
+  "size": {
+    "$type": "dimension",
+    "target-min": { "$value": "44px", "$description": "Minimum touch/pointer target." },
+    "target-tv": { "$value": "56px", "$description": "Minimum D-pad target at 10-foot distance." },
+    "focus-ring": { "$value": "3px" },
+    "icon": { "$value": "20px" }
+  },
+  "breakpoint": {
+    "$type": "dimension",
+    "tablet": { "$value": "700px" }, "desktop": { "$value": "1150px" }, "tv": { "$value": "1920px", "$description": "TV profile is selected with data-profile=\"tv\"; this is the reference canvas width." }
+  },
+  "font": {
+    "size": {
+      "$type": "dimension",
+      "xs": { "$value": "12px" }, "sm": { "$value": "14px" }, "md": { "$value": "16px" }, "lg": { "$value": "20px" }, "xl": { "$value": "28px" }, "2xl": { "$value": "40px" }
+    },
+    "weight": { "$type": "number", "regular": { "$value": 400 }, "medium": { "$value": 500 }, "bold": { "$value": 650 } },
+    "line": { "$type": "number", "body": { "$value": 1.5 }, "tight": { "$value": 1.2 } }
+  },
+  "motion": {
+    "duration": { "$type": "duration", "fast": { "$value": "120ms" }, "base": { "$value": "200ms" }, "slow": { "$value": "360ms" } },
+    "easing": { "$type": "cubicBezier", "standard": { "$value": [0.2, 0, 0, 1] }, "emphasized": { "$value": [0.3, 0, 0, 1] } }
+  },
+  "z": { "$type": "number", "sticky": { "$value": 10 }, "popover": { "$value": 30 }, "dialog": { "$value": 40 }, "toast": { "$value": 50 } },
+  "glass": {
+    "blur": { "$type": "dimension", "subtle": { "$value": "8px" }, "balanced": { "$value": "16px" }, "strong": { "$value": "28px" } },
+    "saturate": { "$type": "number", "subtle": { "$value": 1.1 }, "balanced": { "$value": 1.3 }, "strong": { "$value": 1.5 } }
+  }
+}

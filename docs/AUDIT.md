@@ -1,0 +1,17 @@
+# Phase 1 — Existing Brand & UI Audit
+
+Audit performed read-only on 2026-12-22 before finalizing `@yasora/design-system` v0.1.0. No product repositories were modified.
+
+| Product / Repo | Existing Implementation | Quality | Reuse in Canonical System | Conflicts / Decisions |
+| --- | --- | --- | --- | --- |
+| `Yasora-Labs/Yasora-Design-System` (private) | Existing uncommitted v0.1.0 scaffold in `/Users/USER/Developer/YasoraLabs-Public/Yasora-Design-System` | Strong base: W3C DTCG tokens, Style Dictionary 5, WC components, self-hosted fonts, icons, playground, unit + e2e specs | **Reused as canonical repo** (no duplicate created) | Fixed port (`8792` -> `8790`), light-mode synchronous theme bootstrap, `<main>`/`<h1>` semantics, responsive mobile nav, unslop polish, missing docs/CI/release/propagate scripts |
+| `YasNava` (`razorfish/web/cinematic-minimal.css`, `app.css`, `accessibility.css`) | Flat top bar, centered 6-item pill nav, mobile bottom bar, TV D-pad sidebar, minimal media cards with chips & click-only single-open popover, 64-language self-hosted OFL fonts | High visual & a11y maturity; heavy `!important` overrides tied to YasNava DOM IDs | Reused font subsets (`fonts.css` + `.woff2`), pill nav, media card + chip + click-only single-open popover pattern, TV D-pad spatial focus concept | Generic components only (no YasNava business logic or private source). Violet accent (`#c5b2f2` dark / `#5b4bc4` light) stays in YasNava's theme-scoped `yasora.overrides.css` |
+| `YasCareer` (`src/yascareer/static/styles.css`, `icons/icon.svg`) | Jasmine Glass UI (`#111214` / `#f5f4ef`), gold accent (`#d4af37` / `#8c6a14`), 5-petal jasmine mark (`#F5F2EB` petals + `#C89B3C` center on `#181B21`) | Clean, cohesive, minimal slop | Adopted 5-petal jasmine mark (`src/icons/jasmine-mark.svg`) and ink/ivory/jasmine-gold palette | Canonical accent standardized to `#c89b3c` (dark) / `#8a640f` (light) for WCAG AA contrast across all surfaces |
+| `YasForma` (`src/yasora_studio/app.py` + `android/`) | Tkinter desktop UI with Jasmine Glass constants (`#111317`, `#181B21`, `#20242C`, `#2B303B`, `#F2F0EB`, `#EAE4D7`) | Clean palette, native Tkinter (not WebView) | Palette aligns directly with canonical ink ramp | Consume `dist/js/tokens.json` (Tkinter mapping) and `dist/android/` (Android module) natively; do not wrap in WebView |
+| `YasGuard` (`agentguard.py`) | Local-first CLI tool; no web dashboard CSS found in root checkout | N/A for visual tokens today | Representative status table mock included in playground using `.yas-table` + `.yas-badge` | Future web dashboard consumes `@yasora/design-system` directly |
+| `Website` (`src/styles/tokens.css`, Astro) | Deep navy `#0b0f1a`, lavender `#b4a7f5` / `#5b4bc4`, gold `#d4a853` / `#9a6f1b`, light `#f7f7f9`, IBM Plex Sans/Mono, 4px spacing scale | Very clean token discipline | Spacing scale (4px) and lavender secondary accent compatibility (passes `lint-overrides.mjs` when theme-scoped) | Website may keep its lavender primary accent as a documented theme-scoped override or migrate to canonical ink/gold |
+| `YasMemora` (GitHub read-only check) | Vite/React `web/` + `brand/make_icons.mjs` (AGPL-3.0 + Etude attribution) | Not modified | Reference structure only | **Strictly untouched** (owned by Claude; different licence) |
+
+## Org Repo Check
+
+Checked `gh repo list Yasora-Labs --limit 100`: `Yasora-Labs/Yasora-Design-System` already existed as a private repository, so it was reused instead of creating a duplicate.
