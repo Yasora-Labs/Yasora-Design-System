@@ -1,7 +1,7 @@
 # YasForma — Yasora Jasmine Glass v0.1.0 Integration Handoff
 
 - **Package**: `@yasora/design-system` `v0.1.0` (private repo: `Yasora-Labs/Yasora-Design-System`)
-- **Commit**: `uncommitted`
+- **Commit**: `349505c`
 - **Target worker dispatch**: `ctx_a14cc3cb86dd`
 - **Playground QA URL**: `http://127.0.0.1:8790/`
 
@@ -31,7 +31,7 @@ node /Users/USER/Developer/YasoraLabs-Public/Yasora-Design-System/scripts/lint-o
 
 ## Verification checklist
 
-- [ ] Pinned to `@yasora/design-system` v0.1.0 (`uncommitted`)
+- [ ] Pinned to `@yasora/design-system` v0.1.0 (`349505c`)
 - [ ] Dark and light themes verified; contrast >= WCAG AA
 - [ ] LTR and RTL layouts verified (logical CSS properties; directional icons use `data-mirror="rtl"`)
 - [ ] Reduced motion and solid glass fallback verified

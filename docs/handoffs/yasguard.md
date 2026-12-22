@@ -1,7 +1,7 @@
 # YasGuard — Yasora Jasmine Glass v0.1.0 Integration Handoff
 
 - **Package**: `@yasora/design-system` `v0.1.0` (private repo: `Yasora-Labs/Yasora-Design-System`)
-- **Commit**: `uncommitted`
+- **Commit**: `349505c`
 - **Target worker dispatch**: `ctx_f745debaa617`
 - **Playground QA URL**: `http://127.0.0.1:8790/`
 
@@ -15,7 +15,7 @@ Preserve ALL YasGuard MIT-licensed CLI commands, lock/coordination protocol, loc
 
 ## Platform notes
 
-If YasGuard currently has no web UI in your active branch, record the pinned version (`0.1.0`, ref `uncommitted`) in docs for the dashboard milestone and run `lint-overrides.mjs` when CSS is introduced.
+If YasGuard currently has no web UI in your active branch, record the pinned version (`0.1.0`, ref `349505c`) in docs for the dashboard milestone and run `lint-overrides.mjs` when CSS is introduced.
 
 ## Controlled overrides
 
@@ -31,7 +31,7 @@ node /Users/USER/Developer/YasoraLabs-Public/Yasora-Design-System/scripts/lint-o
 
 ## Verification checklist
 
-- [ ] Pinned to `@yasora/design-system` v0.1.0 (`uncommitted`)
+- [ ] Pinned to `@yasora/design-system` v0.1.0 (`349505c`)
 - [ ] Dark and light themes verified; contrast >= WCAG AA
 - [ ] LTR and RTL layouts verified (logical CSS properties; directional icons use `data-mirror="rtl"`)
 - [ ] Reduced motion and solid glass fallback verified
