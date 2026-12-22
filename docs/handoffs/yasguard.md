@@ -1,7 +1,7 @@
 # YasGuard — Yasora Jasmine Glass v0.4.0 Integration Handoff
 
 - **Package**: `@yasora/design-system` `v0.4.0` (private repo: `Yasora-Labs/Yasora-Design-System`)
-- **Commit**: `304a966`
+- **Commit**: `d73cbde`
 - **Tag**: `v0.4.0`
 - **Look**: YasMemora app glass (neutral grey Midnight, 76% glass dark / 82% light, 18px blur, hairline shadows, 8-16px radii, default accent `#7db0b3` dark / `#0f7a70` light) with per-product accent via `data-product` (`src/css/products.css`)
 - **Playground QA URL**: `http://127.0.0.1:8790/`
@@ -16,7 +16,7 @@ Preserve ALL CLI commands, local-first storage, exit codes, and security invaria
 
 ## Platform notes
 
-If no web UI exists in the current branch, record the pinned version (`0.4.0`, ref `304a966`) for the dashboard milestone and run `lint-overrides.mjs` when CSS is introduced.
+If no web UI exists in the current branch, record the pinned version (`0.4.0`, ref `d73cbde`) for the dashboard milestone and run `lint-overrides.mjs` when CSS is introduced.
 
 ## Controlled overrides
 
@@ -32,7 +32,7 @@ node "${YDS_DIR:-.}/scripts/lint-overrides.mjs" <path/to/yasora.overrides.css>
 
 ## Verification checklist
 
-- [ ] Pinned to `@yasora/design-system` v0.4.0 (`304a966`)
+- [ ] Pinned to `@yasora/design-system` v0.4.0 (`d73cbde`)
 - [ ] Dark and light themes verified; contrast >= WCAG AA
 - [ ] LTR and RTL layouts verified (logical CSS properties; directional icons use `data-mirror="rtl"`)
 - [ ] Reduced motion and solid glass fallback verified
