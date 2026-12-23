@@ -1,5 +1,7 @@
 # Yasora Jasmine Glass Design System
 
+Licensed under [AGPL-3.0](LICENSE). Bundled fonts (Inter, Noto Sans) keep their own SIL OFL-1.1 licence; see `src/fonts/NOTICES.txt` and `src/fonts/OFL-1.1.txt`.
+
 The official, centralized, independently versioned design system for Yasora Labs products (`@yasora/design-system`, currently **private** until owner approval).
 
 ## Playground
